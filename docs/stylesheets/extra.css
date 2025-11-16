@@ -1,0 +1,75 @@
+/* Custom styles for documentation */
+
+/* Grid cards for homepage */
+.grid.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.grid.cards > * {
+  padding: 1.5rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.grid.cards > *:hover {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Emoji sizing */
+.twemoji {
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: middle;
+}
+
+/* Code block improvements */
+.highlight {
+  margin: 1rem 0;
+}
+
+/* Admonition custom colors */
+.admonition.tip {
+  border-left-color: #00c853;
+}
+
+.admonition.warning {
+  border-left-color: #ff9800;
+}
+
+.admonition.danger {
+  border-left-color: #f44336;
+}
+
+/* Table improvements */
+table {
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+table th {
+  background-color: var(--md-default-fg-color--lightest);
+  font-weight: 600;
+}
+
+/* Command line styling */
+code {
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+/* Navigation improvements */
+.md-nav__link--active {
+  font-weight: 600;
+}
+
+/* Footer spacing */
+.md-footer {
+  margin-top: 3rem;
+}
