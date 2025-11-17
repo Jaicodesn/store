@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Documentation - E-Commerce Store</title>
+  <link rel="stylesheet" type="text/css" href="https://unpkg.com/swagger-ui-dist@5.10.0/swagger-ui.css">
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/swagger-api/swagger-ui/master/dist/favicon-32x32.png" sizes="32x32" />
+  <style>
+    html {
+      box-sizing: border-box;
+      overflow: -moz-scrollbars-vertical;
+      overflow-y: scroll;
+    }
+
+    *,
+    *:before,
+    *:after {
+      box-sizing: inherit;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .topbar {
+      background-color: #1a1a1a !important;
+      padding: 10px 0 !important;
+    }
+
+    .topbar-wrapper .link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar-wrapper .link img {
+      height: 40px;
+    }
+
+    .swagger-ui .info {
+      margin: 50px 0;
+    }
+
+    .swagger-ui .info .title {
+      font-size: 36px;
+      font-weight: 700;
+      color: #3b4151;
+    }
+
+    .swagger-ui .scheme-container {
+      background: #f7f7f7;
+      border-radius: 4px;
+      padding: 30px;
+      margin: 30px 0;
+    }
+
+    /* Custom color scheme */
+    .swagger-ui .opblock.opblock-get {
+      background: rgba(97, 175, 254, .1);
+      border-color: #61affe;
+    }
+
+    .swagger-ui .opblock.opblock-get .opblock-summary-method {
+      background: #61affe;
+    }
+
+    .swagger-ui .opblock.opblock-post {
+      background: rgba(73, 204, 144, .1);
+      border-color: #49cc90;
+    }
+
+    .swagger-ui .opblock.opblock-post .opblock-summary-method {
+      background: #49cc90;
+    }
+
+    .swagger-ui .opblock.opblock-put {
+      background: rgba(252, 161, 48, .1);
+      border-color: #fca130;
+    }
+
+    .swagger-ui .opblock.opblock-put .opblock-summary-method {
+      background: #fca130;
+    }
+
+    .swagger-ui .opblock.opblock-delete {
+      background: rgba(249, 62, 62, .1);
+      border-color: #f93e3e;
+    }
+
+    .swagger-ui .opblock.opblock-delete .opblock-summary-method {
+      background: #f93e3e;
+    }
+
+    /* Try it out button */
+    .swagger-ui .btn.execute {
+      background-color: #4990e2;
+      border-color: #4990e2;
+      color: #fff;
+      font-weight: 700;
+      padding: 10px 20px;
+    }
+
+    .swagger-ui .btn.execute:hover {
+      background-color: #3a7bc8;
+      border-color: #3a7bc8;
+    }
+
+    /* Authorization */
+    .swagger-ui .btn.authorize {
+      background: #49cc90;
+      border-color: #49cc90;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .swagger-ui .btn.authorize:hover {
+      background: #3db87a;
+      border-color: #3db87a;
+    }
+
+    /* Dark mode toggle */
+    .theme-toggle {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #3b4151;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    .theme-toggle:hover {
+      transform: scale(1.1);
+      background: #1a1a1a;
+    }
+
+    /* Custom header */
+    .custom-header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .custom-header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .custom-header p {
+      margin: 10px 0 0 0;
+      opacity: 0.9;
+    }
+
+    /* Quick links */
+    .quick-links {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
+    .quick-link {
+      background: white;
+      padding: 10px 20px;
+      border-radius: 4px;
+      text-decoration: none;
+      color: #667eea;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: 2px solid #667eea;
+    }
+
+    .quick-link:hover {
+      background: #667eea;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="custom-header">
+    <h1>🛍️ E-Commerce Fashion Store API</h1>
+    <p>Complete REST API Documentation with Interactive Testing</p>
+    <div class="quick-links">
+      <a href="https://github.com/Jaicodesn/store" class="quick-link" target="_blank">📦 GitHub</a>
+      <a href="/docs" class="quick-link" target="_blank">📚 Full Docs</a>
+      <a href="http://localhost:3000" class="quick-link" target="_blank">🏠 Home</a>
+      <a href="#" class="quick-link" onclick="generateTestToken(); return false;">🔑 Get Test Token</a>
+    </div>
+  </div>
+
+  <div id="swagger-ui"></div>
+
+  <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode">
+    🌙
+  </button>
+
+  <script src="https://unpkg.com/swagger-ui-dist@5.10.0/swagger-ui-bundle.js"></script>
+  <script src="https://unpkg.com/swagger-ui-dist@5.10.0/swagger-ui-standalone-preset.js"></script>
+  <script>
+    window.onload = function() {
+      const ui = SwaggerUIBundle({
+        url: "/swagger.json",
+        dom_id: '#swagger-ui',
+        deepLinking: true,
+        presets: [
+          SwaggerUIBundle.presets.apis,
+          SwaggerUIStandalonePreset
+        ],
+        plugins: [
+          SwaggerUIBundle.plugins.DownloadUrl
+        ],
+        layout: "StandaloneLayout",
+        defaultModelsExpandDepth: 1,
+        defaultModelExpandDepth: 1,
+        docExpansion: "list",
+        filter: true,
+        showRequestHeaders: true,
+        tryItOutEnabled: true,
+        persistAuthorization: true,
+        syntaxHighlight: {
+          activate: true,
+          theme: "monokai"
+        }
+      });
+
+      window.ui = ui;
+    };
+
+    function toggleTheme() {
+      const body = document.body;
+      const button = document.querySelector('.theme-toggle');
+      
+      if (body.classList.contains('dark-mode')) {
+        body.classList.remove('dark-mode');
+        button.textContent = '🌙';
+      } else {
+        body.classList.add('dark-mode');
+        button.textContent = '☀️';
+      }
+    }
+
+    async function generateTestToken() {
+      try {
+        const response = await fetch('/api/auth/test-token', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: 'test@example.com', role: 'admin' })
+        });
+        
+        const data = await response.json();
+        
+        if (data.token) {
+          // Auto-fill authorization
+          window.ui.preauthorizeApiKey('bearerAuth', 'Bearer ' + data.token);
+          
+          // Show success message
+          alert('✅ Test token generated and applied!\n\n' + 
+                'Token: ' + data.token.substring(0, 50) + '...\n\n' +
+                'You can now test protected endpoints.\n\n' +
+                'User: ' + data.user.email + ' (' + data.user.role + ')');
+        }
+      } catch (error) {
+        alert('❌ Failed to generate test token. Make sure the server is running.');
+      }
+    }
+  </script>
+</body>
+</html>

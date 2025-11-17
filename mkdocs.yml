@@ -1,6 +1,6 @@
-site_name: E-Commerce Fashion Store Documentation
-site_description: Complete documentation for AI-powered e-commerce platform with multi-language support, Docker, and Kubernetes deployment
-site_author: E-Commerce Team
+site_name: TrendPad Store Documentation
+site_description: Documentation for TrendPad e-commerce platform - ethnic and contemporary fashion store
+site_author: TrendPad Team
 site_url: https://jaicodesn.github.io/store
 
 repo_name: Jaicodesn/store
@@ -14,16 +14,16 @@ theme:
     # Light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: pink
+      accent: pink
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     # Dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: pink
+      accent: pink
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -53,14 +53,6 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/Jaicodesn/store
-    - icon: fontawesome/brands/docker
-      link: https://hub.docker.com
-  version:
-    provider: mike
-    default: latest
-
-extra_css:
-  - stylesheets/extra.css
 
 markdown_extensions:
   - abbr
@@ -104,39 +96,13 @@ plugins:
   - search:
       lang: en
       separator: '[\s\-\.]+'
-  - minify:
-      minify_html: true
-  - git-revision-date-localized:
-      enable_creation_date: true
-      type: timeago
-      fallback_to_build_date: true
 
 nav:
   - Home:
-    - Overview: index.md
     - Quick Start: START_HERE.md
   
   - Getting Started:
     - Quick Setup: QUICKSTART.md
     - Requirements: REQUIREMENTS.md
-    - Testing Locally: TEST_LOCALLY.md
-  
-  - Architecture:
-    - System Design: ARCHITECTURE.md
-    - File Structure: FILE_STRUCTURE.md
-    - Project Summary: PROJECT_SUMMARY.md
-  
-  - Features:
-    - Global Features: GLOBAL_FEATURES.md
-    - Implementation Status: IMPLEMENTATION_COMPLETE.md
-    - Latest Updates: GLOBAL_UPDATE_SUMMARY.md
-  
-  - Deployment:
-    - Production Deployment: DEPLOYMENT.md
-    - Quick Reference: QUICK_REFERENCE.md
-  
-  - About:
-    - Contributing: CONTRIBUTING.md
-    - License: LICENSE.md
 
-copyright: Copyright &copy; 2025 E-Commerce Fashion Store
+copyright: Copyright &copy; 2025 TrendPad Fashion Store

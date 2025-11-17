@@ -45,19 +45,38 @@ Visit: http://localhost:3000
 ### Admin Dashboard
 Visit: http://localhost:3000/admin
 
-- ✅ Inventory management
-- ✅ Order processing
-- ✅ Returns approval
-- ✅ Sales analytics
+**Product Management:**
+- ✅ Easy drag & drop image upload
+- ✅ Add products with simple form (name, price, stock, description)
+- ✅ Edit/delete existing products
+- ✅ Multi-image support (first image = main product photo)
+- ✅ Category dropdown for easy classification
+
+**Operations:**
+- ✅ Order processing & fulfillment
+- ✅ Returns approval workflow
+- ✅ Inventory tracking
 - ✅ Low stock alerts
-- ✅ AI-powered insights
+- ✅ Sales analytics dashboard
+- ✅ AI-powered demand insights
+
+**How to Add Products:**
+1. Go to http://localhost:3000/admin
+2. Click "Products" tab
+3. Click "Add New Product" button
+4. Drag & drop product images (or click to browse)
+5. Fill in product details (name, SKU, category, price, stock)
+6. Add description, sizes, colors, material
+7. Click "Add Product" - Done! ✅
 
 ## 📝 Important Files
 
 - `app/page.tsx` - Home page
-- `app/admin/page.tsx` - Admin dashboard
+- `app/admin/page.tsx` - Admin dashboard with product upload
 - `app/product/[id]/page.tsx` - Product details
+- `app/shop/*` - All shop categories (Women/Men/Kids + 38 subcategories)
 - `components/ai/AIChat.tsx` - AI chatbot
+- `components/layout/Header.tsx` - Navigation with mobile menu
 - `prisma/schema.prisma` - Database schema
 - `app/api/*` - Backend API routes
 

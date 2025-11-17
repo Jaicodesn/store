@@ -1,33 +1,29 @@
-# E-Commerce Fashion Store
+# TrendPad - Elegant Fashion E-Commerce
 
-A modern, full-stack e-commerce platform built with Next.js 14, TypeScript, and AI-powered features.
+A modern, elegant e-commerce platform for trending ethnic and western fashion, built with Next.js 14, TypeScript, and AI-powered features.
 
 ## 📚 Documentation
 
-All detailed documentation has been organized in the **`/docs`** folder:
+Quick links to get started:
 
-- 🚀 **[START_HERE.md](docs/START_HERE.md)** - Begin here for overview
-- ⚡ **[QUICKSTART.md](docs/QUICKSTART.md)** - Quick setup guide  
-- 🚢 **[DEPLOYMENT.md](docs/DEPLOYMENT.md)** - Production deployment (Docker, K8s, CI/CD)
-- 🧪 **[TEST_LOCALLY.md](docs/TEST_LOCALLY.md)** - Test features locally for free
-- 🏗️ **[ARCHITECTURE.md](docs/ARCHITECTURE.md)** - System architecture
-- 🌍 **[GLOBAL_FEATURES.md](docs/GLOBAL_FEATURES.md)** - Multi-language/currency guide
-- 📦 **[REQUIREMENTS.md](docs/REQUIREMENTS.md)** - Dependencies and requirements
-- 📖 **[QUICK_REFERENCE.md](docs/QUICK_REFERENCE.md)** - Command cheat sheet
+- 🚀 **[docs/START_HERE.md](docs/START_HERE.md)** - Quick overview and setup
+- ⚡ **[docs/QUICKSTART.md](docs/QUICKSTART.md)** - Detailed setup guide  
+- 📦 **[docs/REQUIREMENTS.md](docs/REQUIREMENTS.md)** - Dependencies list
 
 ## Features
 
 ### 🛍️ Customer Features
+- **Elegant Design**: Rose-themed aesthetic inspired by luxury boutiques, serif typography
 - **Responsive Design**: Fully optimized for mobile, tablet, and desktop
-- **Product Catalog**: Browse products with advanced filtering by category, size, color, and price
-- **Product Pages**: Multiple high-quality images, detailed descriptions, reviews, and size guides
-- **Shopping Cart**: Add to cart with size/color selection
+- **Product Catalog**: Browse ethnic and western fashion with category navigation
+- **Shopping Cart**: Add to cart with quantity controls and order summary
 - **Wishlist**: Save favorite items for later
+- **Account Management**: Order history, wishlist, addresses, and settings
 - **Secure Checkout**: Stripe integration with support for cards, Apple Pay, Google Pay
-- **Order Tracking**: Real-time order status updates
-- **Returns Management**: Easy 30-day return process with automated workflows
-- **AI Chatbot**: 24/7 intelligent customer support for FAQs, recommendations, and order tracking
-- **AI Recommendations**: Personalized product suggestions based on browsing history
+- **Multi-language Support**: 11 languages with automatic locale detection
+- **Multi-currency**: 11 currencies with real-time conversion
+- **AI Chatbot**: 24/7 intelligent customer support
+- **AI Recommendations**: Personalized product suggestions
 
 ### 👨‍💼 Admin Features
 - **Inventory Management**: Add, edit, delete products with real-time stock tracking
@@ -51,9 +47,10 @@ All detailed documentation has been organized in the **`/docs`** folder:
 - **Database**: PostgreSQL with Prisma ORM
 - **Payment**: Stripe
 - **AI**: OpenAI GPT-4
-- **State Management**: Zustand
+- **Internationalization**: next-intl (11 languages)
+- **Currency**: Multi-currency support (11 currencies)
+- **Caching**: Redis
 - **UI Components**: Framer Motion, Lucide React
-- **Charts**: Recharts
 
 ## Getting Started
 
@@ -127,24 +124,48 @@ All detailed documentation has been organized in the **`/docs`** folder:
 ```
 store/
 ├── app/
-│   ├── api/              # API routes
-│   │   ├── ai/           # AI features (chat, recommendations)
-│   │   ├── payment/      # Stripe payment integration
-│   │   ├── products/     # Product CRUD operations
-│   │   └── returns/      # Returns management
-│   ├── admin/            # Admin dashboard
-│   ├── product/          # Product pages
-│   ├── layout.tsx        # Root layout
-│   ├── page.tsx          # Home page
-│   └── globals.css       # Global styles
+│   ├── [locale]/         # Internationalized pages
+│   │   ├── about/        # About page
+│   │   ├── account/      # Account dashboard
+│   │   ├── admin/        # Admin dashboard
+│   │   ├── cart/         # Shopping cart
+│   │   ├── careers/      # Careers page
+│   │   ├── help/         # Help center
+│   │   ├── orders/       # Order history
+│   │   ├── privacy/      # Privacy policy
+│   │   ├── product/[id]/ # Product details
+│   │   ├── refunds/      # Refund policy
+│   │   ├── returns/      # Returns page
+│   │   ├── shipping/     # Shipping info
+│   │   ├── shop/         # Shop pages
+│   │   ├── terms/        # Terms of service
+│   │   ├── wishlist/     # Wishlist page
+│   │   ├── layout.tsx    # Root layout
+│   │   ├── page.tsx      # Home page
+│   │   └── globals.css   # Global styles
+│   └── api/              # API routes
+│       ├── ai/           # AI features (chat, recommendations)
+│       ├── auth/         # Test token endpoint
+│       ├── payment/      # Stripe payment integration
+│       ├── products/     # Product CRUD operations
+│       ├── returns/      # Returns management
+│       ├── health/       # Health check
+│       ├── ready/        # Readiness probe
+│       ├── metrics/      # Prometheus metrics
+│       └── swagger/      # API documentation
 ├── components/
 │   ├── ai/               # AI chatbot component
-│   └── layout/           # Header, footer, navigation
+│   └── layout/           # Header, footer (elegant design)
 ├── lib/
-│   └── prisma.ts         # Prisma client instance
+│   ├── prisma.ts         # Prisma client
+│   └── geolocation.ts    # Location & currency detection
 ├── prisma/
 │   └── schema.prisma     # Database schema
-├── public/               # Static assets
+├── public/
+│   ├── api-docs.html     # Swagger UI
+│   └── swagger.json      # API specification
+├── i18n.config.ts        # i18n configuration
+├── middleware.ts         # Locale routing
 ├── package.json
 ├── tsconfig.json
 ├── tailwind.config.ts
@@ -230,13 +251,22 @@ Tested and optimized for:
 
 1. Push code to GitHub
 2. Connect repository to Vercel
-3. Add environment variables in Vercel dashboard
+3. Add environment variables in Vercel dashboard:
+   - `DATABASE_URL`
+   - `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY`
+   - `STRIPE_SECRET_KEY`
+   - `STRIPE_WEBHOOK_SECRET`
+   - `OPENAI_API_KEY`
+   - `JWT_SECRET`
+   - `REDIS_URL` (optional)
+   - `CURRENCY_API_KEY` (optional)
 4. Deploy
 
 ### Other Platforms
 
 Compatible with any Node.js hosting:
 - Netlify
+- Railway
 - AWS
 - Google Cloud
 - DigitalOcean
@@ -280,18 +310,25 @@ For issues or questions:
 
 ## Roadmap
 
+### Completed Features
+- [x] Multi-language support (11 languages)
+- [x] Multi-currency support (11 currencies)
+- [x] Elegant boutique design
+- [x] Account management
+- [x] Wishlist functionality
+- [x] Shopping cart
+- [x] AI chatbot
+- [x] Product recommendations
+
 ### Upcoming Features
-- [ ] Multi-language support
-- [ ] Currency conversion
+- [ ] Real product data integration
+- [ ] User authentication
 - [ ] Social login (Google, Facebook)
-- [ ] Product comparison
-- [ ] Gift cards
-- [ ] Subscription box service
-- [ ] AR try-on feature
-- [ ] Voice search
+- [ ] Product reviews
 - [ ] Live chat with human agents
 - [ ] Loyalty program
-- [ ] Referral system
+- [ ] Order tracking
+- [ ] Email notifications
 
 ## Credits
 

@@ -16,7 +16,7 @@ export default function AIChat() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
-      text: "Hi! I'm your AI shopping assistant. How can I help you today? I can help you find products, track orders, answer questions, and provide personalized recommendations.",
+      text: "Hi! 👋 I'm your TrendPad AI shopping assistant. How can I help you today? I can help you find products, track orders, answer questions, and provide personalized recommendations.",
       sender: 'ai',
       timestamp: new Date(),
     },
@@ -91,7 +91,7 @@ export default function AIChat() {
       {/* Chat Button */}
       <button
         onClick={() => setIsOpen(true)}
-        className={`fixed bottom-6 right-6 bg-primary-600 text-white rounded-full p-4 shadow-lg hover:bg-primary-700 transition-all z-50 ${
+        className={`fixed bottom-6 right-6 bg-rose-500 hover:bg-rose-600 text-white rounded-full p-4 shadow-lg hover:shadow-xl transition-all z-50 ${
           isOpen ? 'scale-0' : 'scale-100'
         }`}
       >
@@ -108,12 +108,12 @@ export default function AIChat() {
             className="fixed bottom-6 right-6 w-96 h-[600px] bg-white rounded-lg shadow-2xl flex flex-col z-50 max-w-[calc(100vw-2rem)]"
           >
             {/* Header */}
-            <div className="bg-primary-600 text-white p-4 rounded-t-lg flex items-center justify-between">
+            <div className="bg-rose-500 text-white p-4 rounded-t-lg flex items-center justify-between">
               <div className="flex items-center space-x-2">
                 <Bot size={24} />
                 <div>
-                  <h3 className="font-semibold">AI Shopping Assistant</h3>
-                  <p className="text-xs text-primary-100">Always here to help</p>
+                  <h3 className="font-semibold">Customer Service</h3>
+                  <p className="text-xs text-gray-300">AI Assistant</p>
                 </div>
               </div>
               <button
@@ -134,7 +134,7 @@ export default function AIChat() {
                   <div
                     className={`max-w-[80%] rounded-lg p-3 ${
                       message.sender === 'user'
-                        ? 'bg-primary-600 text-white'
+                        ? 'bg-rose-500 text-white'
                         : 'bg-gray-100 text-gray-900'
                     }`}
                   >
@@ -180,7 +180,7 @@ export default function AIChat() {
                 <button
                   onClick={handleSend}
                   disabled={!inputValue.trim()}
-                  className="bg-primary-600 text-white p-2 rounded-lg hover:bg-primary-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                  className="bg-rose-500 text-white p-2 rounded-lg hover:bg-rose-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
                 >
                   <Send size={20} />
                 </button>
