@@ -1,0 +1,1070 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for Vasudhā e-commerce platform - ethnic and contemporary fashion store">
+      
+      
+        <meta name="author" content="Vasudhā Team">
+      
+      
+        <link rel="canonical" href="https://jaicodesn.github.io/store/END_TO_END_FLOW/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Complete End-to-End System Flow - Vasudhā Store Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#complete-end-to-end-system-flow" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Vasudhā Store Documentation" class="md-header__button md-logo" aria-label="Vasudhā Store Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13a5 5 0 0 1-5-5h2a3 3 0 0 0 3 3 3 3 0 0 0 3-3h2a5 5 0 0 1-5 5m0-10a3 3 0 0 1 3 3H9a3 3 0 0 1 3-3m7 3h-2a5 5 0 0 0-5-5 5 5 0 0 0-5 5H5c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Vasudhā Store Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Complete End-to-End System Flow
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Jaicodesn/store" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Jaicodesn/store
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../START_HERE/" class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../QUICKSTART/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Vasudhā Store Documentation" class="md-nav__button md-logo" aria-label="Vasudhā Store Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13a5 5 0 0 1-5-5h2a3 3 0 0 0 3 3 3 3 0 0 0 3-3h2a5 5 0 0 1-5 5m0-10a3 3 0 0 1 3 3H9a3 3 0 0 1 3-3m7 3h-2a5 5 0 0 0-5-5 5 5 0 0 0-5 5H5c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2"/></svg>
+
+    </a>
+    Vasudhā Store Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Jaicodesn/store" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Jaicodesn/store
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Home
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../START_HERE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../QUICKSTART/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../REQUIREMENTS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#master-flow-all-user-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Master Flow: All User Types
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-view-this-flowchart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to View This Flowchart
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-features-shown" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Features Shown
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="complete-end-to-end-system-flow">Complete End-to-End System Flow<a class="headerlink" href="#complete-end-to-end-system-flow" title="Permanent link">&para;</a></h1>
+<h2 id="master-flow-all-user-types">Master Flow: All User Types<a class="headerlink" href="#master-flow-all-user-types" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TB
+    Start([User Visits Vasudha Store]) --&gt; UserType{User Type?}
+
+    %% GUEST PATH
+    UserType --&gt;|New Visitor| GuestBrowse[Browse as Guest]
+    GuestBrowse --&gt; GuestActions{Action?}
+
+    GuestActions --&gt;|View Products| ProductAPI1[GET /api/products]
+    ProductAPI1 --&gt; ProductDB1[(Query Product Table&lt;br/&gt;Filter, Search, Sort)]
+    ProductDB1 --&gt; ShowProducts1[Display Product Grid&lt;br/&gt;Images, Prices, Stock]
+    ShowProducts1 --&gt; GuestActions
+
+    GuestActions --&gt;|Add to Cart| LocalCart[Add to localStorage&lt;br/&gt;vasudha_cart]
+    LocalCart --&gt; CartEvent1[Dispatch cartUpdated Event]
+    CartEvent1 --&gt; UpdateCounter1[Update Cart Counter Badge]
+    UpdateCounter1 --&gt; GuestActions
+
+    GuestActions --&gt;|Checkout| GuestCheckout{Checkout As?}
+
+    GuestCheckout --&gt;|Guest User| GuestAPI[POST /api/auth/guest]
+    GuestAPI --&gt; CreateGuestUser[(Create User&lt;br/&gt;role=GUEST, password=null)]
+    CreateGuestUser --&gt; CreateGuestCustomer[(Create Customer&lt;br/&gt;isGuest=true&lt;br/&gt;guestExpiry=7days)]
+    CreateGuestCustomer --&gt; GuestJWT[Generate JWT 24h]
+    GuestJWT --&gt; GuestOrder[Place Order Process]
+
+    GuestCheckout --&gt;|Sign Up| SignupForm[Show Signup Form]
+    SignupForm --&gt; SignupAPI[POST /api/auth/signup]
+    SignupAPI --&gt; CreateUser[(Create User&lt;br/&gt;role=CUSTOMER)]
+    CreateUser --&gt; CreateCustomer[(Create Customer&lt;br/&gt;isGuest=false)]
+    CreateCustomer --&gt; MigrateCart[Migrate localStorage Cart&lt;br/&gt;to Database]
+    MigrateCart --&gt; CustomerJWT[Generate JWT]
+    CustomerJWT --&gt; CustomerDashboard
+
+    %% CUSTOMER PATH
+    UserType --&gt;|Returning Customer| LoginForm[Show Login Form]
+    LoginForm --&gt; LoginAPI[POST /api/auth/login]
+    LoginAPI --&gt; ValidateCreds{Valid&lt;br/&gt;Credentials?}
+    ValidateCreds --&gt;|No| LoginError[401 Error]
+    LoginError --&gt; LoginForm
+
+    ValidateCreds --&gt;|Yes| QueryUserCustomer[(Query User&lt;br/&gt;Join Customer Table)]
+    QueryUserCustomer --&gt; CheckCustomerRole{Role =&lt;br/&gt;CUSTOMER?}
+    CheckCustomerRole --&gt;|No| LoginError
+    CheckCustomerRole --&gt;|Yes| GenCustomerJWT[Generate JWT&lt;br/&gt;Include loyaltyPoints]
+    GenCustomerJWT --&gt; StoreSession[Store in localStorage&lt;br/&gt;vasudha_token&lt;br/&gt;vasudha_user]
+    StoreSession --&gt; CustomerDashboard[Customer Dashboard]
+
+    CustomerDashboard --&gt; CustomerActions{Choose Action}
+
+    %% CUSTOMER SHOPPING
+    CustomerActions --&gt;|Shop| BrowseProducts[Browse Products]
+    BrowseProducts --&gt; ProductAPI2[GET /api/products]
+    ProductAPI2 --&gt; ProductDB2[(Query Products&lt;br/&gt;category, featured, trending)]
+    ProductDB2 --&gt; ShowProducts2[Display with Filters]
+    ShowProducts2 --&gt; ProductDetail{View&lt;br/&gt;Details?}
+
+    ProductDetail --&gt;|Yes| ProductPage[GET /api/products/id]
+    ProductPage --&gt; ProductQuery[(Query Product&lt;br/&gt;Include Reviews)]
+    ProductQuery --&gt; ShowDetail[Show: Images, Price&lt;br/&gt;Stock, Sizes, Colors&lt;br/&gt;Reviews, Rating]
+    ShowDetail --&gt; ProductActions{Action?}
+
+    ProductActions --&gt;|Add to Cart| AddCartAPI[Add to Cart]
+    AddCartAPI --&gt; CartDB[(Insert/Update CartItem&lt;br/&gt;customerId, productId&lt;br/&gt;quantity, size, color)]
+    CartDB --&gt; CartEvent2[Dispatch cartUpdated]
+    CartEvent2 --&gt; UpdateCounter2[Update Badge]
+    UpdateCounter2 --&gt; CustomerDashboard
+
+    ProductActions --&gt;|Add to Wishlist| WishlistAPI[POST /api/wishlist]
+    WishlistAPI --&gt; WishlistDB[(Insert Wishlist&lt;br/&gt;customerId, productId)]
+    WishlistDB --&gt; CustomerDashboard
+
+    ProductActions --&gt;|Write Review| ReviewAPI[POST /api/reviews]
+    ReviewAPI --&gt; ReviewDB[(Insert Review&lt;br/&gt;customerId, productId&lt;br/&gt;rating, comment)]
+    ReviewDB --&gt; CustomerDashboard
+
+    %% CHECKOUT PROCESS
+    CustomerActions --&gt;|Checkout| ViewCartPage[View Cart Page]
+    ViewCartPage --&gt; LoadCart[(Query CartItems&lt;br/&gt;Join Products)]
+    LoadCart --&gt; CalcTotals[Calculate:&lt;br/&gt;Subtotal&lt;br/&gt;GST 18%&lt;br/&gt;Shipping ₹50 or Free]
+    CalcTotals --&gt; ShowCart[Display Cart Summary]
+    ShowCart --&gt; ProceedCheckout[Proceed to Checkout]
+
+    ProceedCheckout --&gt; AddressStep{Have&lt;br/&gt;Address?}
+    AddressStep --&gt;|No| AddressForm[Enter New Address]
+    AddressForm --&gt; AddressAPI[POST /api/address]
+    AddressAPI --&gt; AddressDBInsert[(Insert Address&lt;br/&gt;customerId&lt;br/&gt;fullName, phone&lt;br/&gt;addressLine1, city, state)]
+    AddressDBInsert --&gt; PaymentStep
+
+    AddressStep --&gt;|Yes| SelectAddress[Select Saved Address]
+    SelectAddress --&gt; AddressDBQuery[(Query Addresses&lt;br/&gt;WHERE customerId)]
+    AddressDBQuery --&gt; PaymentStep[Choose Payment Method]
+
+    PaymentStep --&gt; PaymentChoice{Payment&lt;br/&gt;Method?}
+    PaymentChoice --&gt;|Card/UPI| PaymentIntentAPI[POST /api/payment/create-intent]
+    PaymentIntentAPI --&gt; StripeIntent[Create Stripe PaymentIntent]
+    StripeIntent --&gt; PlaceOrderBtn[Place Order Button]
+
+    PaymentChoice --&gt;|COD| PlaceOrderBtn
+
+    %% ORDER TRANSACTION
+    PlaceOrderBtn --&gt; OrderAPI[POST /api/orders]
+    OrderAPI --&gt; StartTxn[🔒 BEGIN TRANSACTION]
+
+    StartTxn --&gt; GenOrderNum[Generate orderNumber&lt;br/&gt;ORD-timestamp-random]
+    GenOrderNum --&gt; ValidateStock{All Items&lt;br/&gt;In Stock?}
+    ValidateStock --&gt;|No| RollbackStock[ROLLBACK]
+    RollbackStock --&gt; OutOfStockErr[400 Out of Stock Error]
+    OutOfStockErr --&gt; ShowCart
+
+    ValidateStock --&gt;|Yes| InsertOrder[(INSERT Order&lt;br/&gt;customerId, orderNumber&lt;br/&gt;status=PENDING&lt;br/&gt;paymentStatus=PENDING&lt;br/&gt;subtotal, tax, shipping&lt;br/&gt;total, addresses)]
+
+    InsertOrder --&gt; LoopItems[For Each Cart Item]
+    LoopItems --&gt; InsertOrderItem[(INSERT OrderItem&lt;br/&gt;orderId, productId&lt;br/&gt;name, price, quantity&lt;br/&gt;size, color, image)]
+    InsertOrderItem --&gt; UpdateProductStock[(UPDATE Product&lt;br/&gt;SET stock = stock - quantity)]
+    UpdateProductStock --&gt; MoreItems{More&lt;br/&gt;Items?}
+    MoreItems --&gt;|Yes| LoopItems
+
+    MoreItems --&gt;|No| UpdateCustomerMetrics[(UPDATE Customer&lt;br/&gt;totalSpent += total&lt;br/&gt;orderCount += 1&lt;br/&gt;loyaltyPoints += floor total/100)]
+    UpdateCustomerMetrics --&gt; ClearCartDB[(DELETE CartItems&lt;br/&gt;WHERE customerId)]
+    ClearCartDB --&gt; CommitTxn[✅ COMMIT TRANSACTION]
+
+    CommitTxn --&gt; SendOrderEmail[Send Order Confirmation Email]
+    SendOrderEmail --&gt; NotifyWarehouse[Notify Warehouse Team]
+    NotifyWarehouse --&gt; OrderSuccess[Show Order Success Page&lt;br/&gt;Display orderNumber]
+    OrderSuccess --&gt; CustomerDashboard
+
+    %% GUEST ORDER (Simplified)
+    GuestOrder --&gt; GuestOrderAPI[POST /api/orders]
+    GuestOrderAPI --&gt; GuestOrderTxn[Same Transaction Process&lt;br/&gt;as Customer Order]
+    GuestOrderTxn --&gt; GuestOrderSuccess[Order Placed&lt;br/&gt;Email Confirmation]
+    GuestOrderSuccess --&gt; End1([Guest Session Ends])
+
+    %% POST-ORDER ACTIONS
+    CustomerActions --&gt;|Track Orders| OrderHistory[View Order History]
+    OrderHistory --&gt; OrderHistoryAPI[GET /api/orders]
+    OrderHistoryAPI --&gt; OrderHistoryDB[(Query Orders&lt;br/&gt;WHERE customerId&lt;br/&gt;Include OrderItems)]
+    OrderHistoryDB --&gt; ShowOrders[Display Order List&lt;br/&gt;Status, Date, Total]
+    ShowOrders --&gt; SelectOrderTrack{Select&lt;br/&gt;Order?}
+
+    SelectOrderTrack --&gt;|Yes| TrackAPI[GET /api/orders/id]
+    TrackAPI --&gt; TrackDB[(Query Order Details&lt;br/&gt;Include Items, Tracking)]
+    TrackDB --&gt; ShowTracking[Show:&lt;br/&gt;Order Status Timeline&lt;br/&gt;Tracking Number&lt;br/&gt;Carrier Info&lt;br/&gt;Estimated Delivery]
+    ShowTracking --&gt; TrackActions{Action?}
+
+    TrackActions --&gt;|Request Return| ReturnForm[Fill Return Request Form]
+    ReturnForm --&gt; ReturnAPI[POST /api/returns]
+    ReturnAPI --&gt; ReturnDBInsert[(INSERT Return&lt;br/&gt;orderId, customerId&lt;br/&gt;reason, description&lt;br/&gt;items JSON&lt;br/&gt;status=REQUESTED&lt;br/&gt;refundAmount)]
+    ReturnDBInsert --&gt; NotifySupport[Notify Customer Support]
+    NotifySupport --&gt; ReturnConfirm[Show Return Confirmation]
+    ReturnConfirm --&gt; CustomerDashboard
+
+    SelectOrderTrack --&gt;|No| CustomerDashboard
+    TrackActions --&gt;|Back| CustomerDashboard
+
+    %% ADMIN PATH
+    UserType --&gt;|Admin Login| AdminLogin[Admin Login Form]
+    AdminLogin --&gt; AdminLoginAPI[POST /api/auth/login]
+    AdminLoginAPI --&gt; ValidateAdmin{Valid &amp;&lt;br/&gt;Role=ADMIN?}
+    ValidateAdmin --&gt;|No| AdminError[401 Unauthorized]
+    AdminError --&gt; AdminLogin
+
+    ValidateAdmin --&gt;|Yes| QueryAdmin[(Query User&lt;br/&gt;Join Admin Table&lt;br/&gt;Get department, permissions)]
+    QueryAdmin --&gt; CheckActive{isActive =&lt;br/&gt;true?}
+    CheckActive --&gt;|No| AdminDisabled[403 Admin Disabled]
+    CheckActive --&gt;|Yes| GenAdminJWT[Generate JWT&lt;br/&gt;Include:&lt;br/&gt;adminId, department&lt;br/&gt;permissions array]
+    GenAdminJWT --&gt; StoreAdminSession[Store Admin Session]
+    StoreAdminSession --&gt; AdminDashboard[Admin Dashboard]
+
+    AdminDashboard --&gt; CheckDept{Department?}
+
+    %% CONTENT TEAM
+    CheckDept --&gt;|CONTENT| ContentDash[Content Dashboard]
+    ContentDash --&gt; ContentAction{Action?}
+
+    ContentAction --&gt;|View Products| ContentViewAPI[GET /api/admin/products]
+    ContentViewAPI --&gt; CheckPerm1{Has&lt;br/&gt;products.view?}
+    CheckPerm1 --&gt;|No| Forbidden1[403 Forbidden]
+    CheckPerm1 --&gt;|Yes| ContentProductQuery[(Query All Products)]
+    ContentProductQuery --&gt; ShowContentProducts[Display Product Manager]
+    ShowContentProducts --&gt; ContentAction
+
+    ContentAction --&gt;|Update Product| ContentUpdateAPI[PATCH /api/admin/products/id]
+    ContentUpdateAPI --&gt; CheckPerm2{Has&lt;br/&gt;products.update?}
+    CheckPerm2 --&gt;|No| Forbidden2[403 Forbidden]
+    CheckPerm2 --&gt;|Yes| UpdateProductDB[(UPDATE Product&lt;br/&gt;name, description&lt;br/&gt;images, price, stock)]
+    UpdateProductDB --&gt; LogContent[Log: admin.email + action]
+    LogContent --&gt; ContentSuccess[200 Success]
+    ContentSuccess --&gt; ContentDash
+
+    %% WAREHOUSE TEAM
+    CheckDept --&gt;|WAREHOUSE| WarehouseDash[Warehouse Dashboard]
+    WarehouseDash --&gt; ViewPendingOrders[View Pending Orders]
+    ViewPendingOrders --&gt; WarehouseOrderAPI[GET /api/admin/orders?status=PENDING]
+    WarehouseOrderAPI --&gt; CheckPerm3{Has&lt;br/&gt;orders.view?}
+    CheckPerm3 --&gt;|No| Forbidden3[403 Forbidden]
+    CheckPerm3 --&gt;|Yes| WarehouseOrderQuery[(Query Orders&lt;br/&gt;status=PENDING&lt;br/&gt;Include items, customer)]
+    WarehouseOrderQuery --&gt; ShowWarehouseOrders[Display Order Queue]
+
+    ShowWarehouseOrders --&gt; SelectWarehouseOrder[Select Order to Process]
+    SelectWarehouseOrder --&gt; ProcessOrderAPI[PATCH /api/admin/orders/id/warehouse]
+    ProcessOrderAPI --&gt; CheckPerm4{Has&lt;br/&gt;orders.process?}
+    CheckPerm4 --&gt;|No| Forbidden4[403 Forbidden]
+    CheckPerm4 --&gt;|Yes| VerifyStockAdmin[(Verify Product Stock)]
+    VerifyStockAdmin --&gt; StockOK{Stock&lt;br/&gt;Available?}
+    StockOK --&gt;|No| StockErrorAdmin[400 Insufficient Stock]
+    StockOK --&gt;|Yes| UpdateOrderProcessing[(UPDATE Order&lt;br/&gt;status=PROCESSING&lt;br/&gt;notes=picked_packed)]
+    UpdateOrderProcessing --&gt; LogWarehouse[Log: warehouse_admin]
+    LogWarehouse --&gt; NotifyShippingTeam[Notify Shipping Team]
+    NotifyShippingTeam --&gt; WarehouseDash
+
+    %% SHIPPING TEAM
+    CheckDept --&gt;|SHIPPING| ShippingDash[Shipping Dashboard]
+    ShippingDash --&gt; ViewReadyShip[View Orders Ready to Ship]
+    ViewReadyShip --&gt; ShippingOrderAPI[GET /api/admin/orders?status=PROCESSING]
+    ShippingOrderAPI --&gt; CheckPerm5{Has&lt;br/&gt;shipping.view?}
+    CheckPerm5 --&gt;|No| Forbidden5[403 Forbidden]
+    CheckPerm5 --&gt;|Yes| ShippingOrderQuery[(Query Orders&lt;br/&gt;status=PROCESSING)]
+    ShippingOrderQuery --&gt; ShowShippingOrders[Display Orders]
+
+    ShowShippingOrders --&gt; SelectShipOrder[Select Order]
+    SelectShipOrder --&gt; AddTrackingForm[Enter Tracking Info]
+    AddTrackingForm --&gt; ShippingUpdateAPI[PATCH /api/admin/orders/id/shipping]
+    ShippingUpdateAPI --&gt; CheckPerm6{Has&lt;br/&gt;shipping.update?}
+    CheckPerm6 --&gt;|No| Forbidden6[403 Forbidden]
+    CheckPerm6 --&gt;|Yes| UpdateShippingDB[(UPDATE Order&lt;br/&gt;trackingNumber&lt;br/&gt;carrier&lt;br/&gt;status=SHIPPED)]
+    UpdateShippingDB --&gt; SendTrackingEmail[Email Tracking to Customer]
+    SendTrackingEmail --&gt; LogShipping[Log: shipping_admin]
+    LogShipping --&gt; ShippingDash
+
+    %% CUSTOMER SUPPORT TEAM
+    CheckDept --&gt;|CUSTOMER_SUPPORT| SupportDash[Support Dashboard]
+    SupportDash --&gt; SupportAction{Action?}
+
+    SupportAction --&gt;|View Returns| ViewReturnsAPI[GET /api/admin/returns?status=REQUESTED]
+    ViewReturnsAPI --&gt; CheckPerm7{Has&lt;br/&gt;returns.view?}
+    CheckPerm7 --&gt;|No| Forbidden7[403 Forbidden]
+    CheckPerm7 --&gt;|Yes| ReturnQuery[(Query Returns&lt;br/&gt;status=REQUESTED&lt;br/&gt;Include order, items)]
+    ReturnQuery --&gt; ShowReturns[Display Return Requests]
+
+    ShowReturns --&gt; ReviewReturnReq[Review Return Request]
+    ReviewReturnReq --&gt; ReturnDecision{Approve&lt;br/&gt;or Reject?}
+
+    ReturnDecision --&gt;|Approve| ApproveReturnAPI[POST /api/admin/returns/id/approve]
+    ApproveReturnAPI --&gt; CheckPerm8{Has&lt;br/&gt;returns.approve?}
+    CheckPerm8 --&gt;|No| Forbidden8[403 Forbidden]
+    CheckPerm8 --&gt;|Yes| UpdateReturnApprove[(UPDATE Return&lt;br/&gt;status=APPROVED&lt;br/&gt;approvedAt=now)]
+    UpdateReturnApprove --&gt; EmailReturnApprove[Email Customer: Approved]
+    EmailReturnApprove --&gt; ProcessRefundQ{Process&lt;br/&gt;Refund Now?}
+
+    ReturnDecision --&gt;|Reject| RejectReturnAPI[POST /api/admin/returns/id/reject]
+    RejectReturnAPI --&gt; UpdateReturnReject[(UPDATE Return&lt;br/&gt;status=REJECTED)]
+    UpdateReturnReject --&gt; EmailReturnReject[Email Customer: Rejected]
+    EmailReturnReject --&gt; SupportDash
+
+    ProcessRefundQ --&gt;|Yes| RefundAPI[POST /api/admin/returns/id/refund]
+    RefundAPI --&gt; CheckPerm9{Has&lt;br/&gt;refunds.process?}
+    CheckPerm9 --&gt;|No| Forbidden9[403 Forbidden]
+    CheckPerm9 --&gt;|Yes| StartRefundTxn[🔒 BEGIN TRANSACTION]
+
+    StartRefundTxn --&gt; ProcessGatewayRefund[Process Payment Gateway Refund]
+    ProcessGatewayRefund --&gt; GatewaySuccess{Gateway&lt;br/&gt;Success?}
+    GatewaySuccess --&gt;|No| RollbackRefund[ROLLBACK]
+    RollbackRefund --&gt; RefundError[500 Gateway Error]
+
+    GatewaySuccess --&gt;|Yes| UpdateReturnRefunded[(UPDATE Return&lt;br/&gt;status=REFUNDED&lt;br/&gt;refundedAt=now)]
+    UpdateReturnRefunded --&gt; UpdateOrderRefunded[(UPDATE Order&lt;br/&gt;paymentStatus=REFUNDED)]
+    UpdateOrderRefunded --&gt; RestoreProductStock[(UPDATE Product&lt;br/&gt;stock += quantity&lt;br/&gt;for each returned item)]
+    RestoreProductStock --&gt; CommitRefund[✅ COMMIT TRANSACTION]
+    CommitRefund --&gt; EmailRefundComplete[Email: Refund Processed]
+    EmailRefundComplete --&gt; LogRefund[Log: support_admin + amount]
+    LogRefund --&gt; SupportDash
+
+    ProcessRefundQ --&gt;|Later| SupportDash
+
+    SupportAction --&gt;|View Customer| ViewCustomerAPI[GET /api/admin/customers/id]
+    ViewCustomerAPI --&gt; CheckPerm10{Has&lt;br/&gt;customers.view?}
+    CheckPerm10 --&gt;|No| Forbidden10[403 Forbidden]
+    CheckPerm10 --&gt;|Yes| CustomerProfileQuery[(Query Customer&lt;br/&gt;Include:&lt;br/&gt;orders, addresses&lt;br/&gt;reviews, wishlist)]
+    CustomerProfileQuery --&gt; ShowCustomerProfile[Display Customer 360 View]
+    ShowCustomerProfile --&gt; SupportDash
+
+    %% FINANCE TEAM
+    CheckDept --&gt;|FINANCE| FinanceDash[Finance Dashboard]
+    FinanceDash --&gt; FinanceAction{Action?}
+
+    FinanceAction --&gt;|Revenue Report| RevenueAPI[GET /api/admin/finance/revenue]
+    RevenueAPI --&gt; CheckPerm11{Has&lt;br/&gt;analytics.finance?}
+    CheckPerm11 --&gt;|No| Forbidden11[403 Forbidden]
+    CheckPerm11 --&gt;|Yes| RevenueAgg[(Aggregate Orders&lt;br/&gt;paymentStatus=PAID&lt;br/&gt;_sum total, tax&lt;br/&gt;GROUP BY period)]
+    RevenueAgg --&gt; CalcRevenue[Calculate Revenue Metrics]
+    CalcRevenue --&gt; ShowRevenueChart[Display Revenue Chart&lt;br/&gt;Daily, Weekly, Monthly]
+    ShowRevenueChart --&gt; FinanceDash
+
+    FinanceAction --&gt;|Financial Report| FinanceReportAPI[GET /api/admin/finance/report]
+    FinanceReportAPI --&gt; CheckPerm12{Has&lt;br/&gt;analytics.finance?}
+    CheckPerm12 --&gt;|No| Forbidden12[403 Forbidden]
+    CheckPerm12 --&gt;|Yes| MultiQuery[Query Multiple Aggregates]
+    MultiQuery --&gt; GetAllMetrics[(Get:&lt;br/&gt;Total Revenue&lt;br/&gt;Total Tax&lt;br/&gt;Total Refunds&lt;br/&gt;Payment Method Split&lt;br/&gt;Order Count)]
+    GetAllMetrics --&gt; CalcFinancials[Calculate:&lt;br/&gt;Net Revenue&lt;br/&gt;Gross Profit&lt;br/&gt;Margins]
+    CalcFinancials --&gt; ShowFinanceReport[Display Financial Report]
+    ShowFinanceReport --&gt; FinanceDash
+
+    FinanceAction --&gt;|Export Data| ExportAPI[GET /api/admin/finance/export?format=csv]
+    ExportAPI --&gt; CheckPerm13{Has&lt;br/&gt;analytics.export?}
+    CheckPerm13 --&gt;|No| Forbidden13[403 Forbidden]
+    CheckPerm13 --&gt;|Yes| QueryExportData[(Query Order Data&lt;br/&gt;with Date Range)]
+    QueryExportData --&gt; GenerateCSV[Generate CSV File]
+    GenerateCSV --&gt; DownloadCSV[Download: financial_report.csv]
+    DownloadCSV --&gt; FinanceDash
+
+    %% SUPER ADMIN
+    CheckDept --&gt;|SUPER_ADMIN| SuperAdminDash[Super Admin Dashboard]
+    SuperAdminDash --&gt; SuperAction{Action?}
+    SuperAction --&gt;|Manage Admins| AdminMgmt[Admin Management]
+    AdminMgmt --&gt; CreateAdminAPI[POST /api/admin/admins]
+    CreateAdminAPI --&gt; CreateAdminUser[(Create User role=ADMIN&lt;br/&gt;Create Admin with:&lt;br/&gt;department, permissions)]
+    CreateAdminUser --&gt; SuperAdminDash
+
+    SuperAction --&gt;|View Analytics| AnalyticsOverview[GET /api/admin/analytics/overview]
+    AnalyticsOverview --&gt; AnalyticsQuery[(Query All Metrics:&lt;br/&gt;Orders, Revenue&lt;br/&gt;Customers, Products)]
+    AnalyticsQuery --&gt; ShowAnalytics[Display Complete Dashboard]
+    ShowAnalytics --&gt; SuperAdminDash
+
+    SuperAction --&gt;|System Settings| SystemSettings[Manage System Settings]
+    SystemSettings --&gt; SuperAdminDash
+
+    %% END STATES
+    ProductDetail --&gt;|No| CustomerDashboard
+    CustomerActions --&gt;|Logout| Logout1[Clear Session]
+    Logout1 --&gt; End2([Session Ended])
+
+    Forbidden1 --&gt; AdminDashboard
+    Forbidden2 --&gt; AdminDashboard
+    Forbidden3 --&gt; AdminDashboard
+    Forbidden4 --&gt; AdminDashboard
+    Forbidden5 --&gt; AdminDashboard
+    Forbidden6 --&gt; AdminDashboard
+    Forbidden7 --&gt; AdminDashboard
+    Forbidden8 --&gt; AdminDashboard
+    Forbidden9 --&gt; AdminDashboard
+    Forbidden10 --&gt; AdminDashboard
+    Forbidden11 --&gt; AdminDashboard
+    Forbidden12 --&gt; AdminDashboard
+    Forbidden13 --&gt; AdminDashboard
+
+    style Start fill:#e1f5e1
+    style End1 fill:#e1f5e1
+    style End2 fill:#e1f5e1
+    style StartTxn fill:#fff3cd
+    style CommitTxn fill:#d4edda
+    style StartRefundTxn fill:#fff3cd
+    style CommitRefund fill:#d4edda
+    style OutOfStockErr fill:#f8d7da
+    style RollbackStock fill:#f8d7da
+    style RollbackRefund fill:#f8d7da
+    style RefundError fill:#f8d7da
+    style Forbidden1 fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style Forbidden4 fill:#f8d7da
+    style Forbidden5 fill:#f8d7da
+    style Forbidden6 fill:#f8d7da
+    style Forbidden7 fill:#f8d7da
+    style Forbidden8 fill:#f8d7da
+    style Forbidden9 fill:#f8d7da
+    style Forbidden10 fill:#f8d7da
+    style Forbidden11 fill:#f8d7da
+    style Forbidden12 fill:#f8d7da
+    style Forbidden13 fill:#f8d7da</code></pre>
+<h2 id="how-to-view-this-flowchart">How to View This Flowchart<a class="headerlink" href="#how-to-view-this-flowchart" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>In VS Code</strong>: Open this file and press <code>Cmd+Shift+V</code> (Mac) or <code>Ctrl+Shift+V</code> (Windows)</li>
+<li><strong>On GitHub</strong>: Push to your repository and view online</li>
+<li><strong>Export as Image</strong>: Copy the diagram to https://mermaid.live</li>
+</ol>
+<h2 id="key-features-shown">Key Features Shown<a class="headerlink" href="#key-features-shown" title="Permanent link">&para;</a></h2>
+<p>✅ <strong>3 User Types</strong>: Guest → Customer → Admin (6 departments)<br />
+✅ <strong>Complete Flows</strong>: Browse → Cart → Checkout → Order → Track → Return<br />
+✅ <strong>Transactions</strong>: Order placement and refund with rollback handling<br />
+✅ <strong>Permission Checks</strong>: Every admin action validates permissions<br />
+✅ <strong>Database Operations</strong>: All CRUD operations with table names<br />
+✅ <strong>Error Handling</strong>: 400, 401, 403, 500 responses<br />
+✅ <strong>Event System</strong>: cartUpdated events for UI sync<br />
+✅ <strong>Notifications</strong>: Email confirmations and team notifications  </p>
+<p>This is the complete end-to-end system flow in one visual diagram! 🎯</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Vasudhā Fashion Store
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/Jaicodesn/store" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

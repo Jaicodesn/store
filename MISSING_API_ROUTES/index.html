@@ -1,0 +1,1474 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for Vasudhā e-commerce platform - ethnic and contemporary fashion store">
+      
+      
+        <meta name="author" content="Vasudhā Team">
+      
+      
+        <link rel="canonical" href="https://jaicodesn.github.io/store/MISSING_API_ROUTES/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>Missing API Routes - Complete RBAC Audit - Vasudhā Store Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#missing-api-routes-complete-rbac-audit" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Vasudhā Store Documentation" class="md-header__button md-logo" aria-label="Vasudhā Store Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13a5 5 0 0 1-5-5h2a3 3 0 0 0 3 3 3 3 0 0 0 3-3h2a5 5 0 0 1-5 5m0-10a3 3 0 0 1 3 3H9a3 3 0 0 1 3-3m7 3h-2a5 5 0 0 0-5-5 5 5 0 0 0-5 5H5c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Vasudhā Store Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Missing API Routes - Complete RBAC Audit
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Jaicodesn/store" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Jaicodesn/store
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../START_HERE/" class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../QUICKSTART/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Vasudhā Store Documentation" class="md-nav__button md-logo" aria-label="Vasudhā Store Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13a5 5 0 0 1-5-5h2a3 3 0 0 0 3 3 3 3 0 0 0 3-3h2a5 5 0 0 1-5 5m0-10a3 3 0 0 1 3 3H9a3 3 0 0 1 3-3m7 3h-2a5 5 0 0 0-5-5 5 5 0 0 0-5 5H5c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2"/></svg>
+
+    </a>
+    Vasudhā Store Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Jaicodesn/store" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Jaicodesn/store
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Home
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../START_HERE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../QUICKSTART/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../REQUIREMENTS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-was-missing-earlier" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What Was Missing Earlier
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What Was Missing Earlier">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#product-management-admin-content-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Product Management (Admin - Content Team)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complete-missing-api-routes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete Missing API Routes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Complete Missing API Routes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-customer-cart-management-guestcustomer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Customer Cart Management (Guest/Customer)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-customer-wishlist-management-customer-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Customer Wishlist Management (Customer Only)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-customer-address-management-customer-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Customer Address Management (Customer Only)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-customer-reviews-customer-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Customer Reviews (Customer Only)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-customer-orders-customer-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Customer Orders (Customer Only)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-customer-profile-customer-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Customer Profile (Customer Only)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-admin-customer-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Admin - Customer Management
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-search-filtering-guestcustomer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Search &amp; Filtering (Guest/Customer)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-checkout-process-customerguest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Checkout Process (Customer/Guest)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-admin-inventory-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Admin - Inventory Management
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-admin-user-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Admin - User Management
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-notifications-customeradmin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Notifications (Customer/Admin)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-admin-shipping-labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Admin - Shipping Labels
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-coupons-discounts-customeradmin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Coupons &amp; Discounts (Customer/Admin)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-tracking-customer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Tracking (Customer)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary-by-user-type" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Summary by User Type
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Summary by User Type">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#guest-user-missing-routes-9-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guest User - Missing Routes (9 categories)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#customer-user-missing-routes-15-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Customer User - Missing Routes (15 categories)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#admin-user-missing-routes-12-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Admin User - Missing Routes (12 categories)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#priority-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Priority Levels
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Priority Levels">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#critical-must-have-for-mvp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔴 Critical (Must Have for MVP)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#high-priority-important-for-launch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🟡 High Priority (Important for Launch)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#medium-priority-post-launch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🟢 Medium Priority (Post-Launch)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#low-priority-future-enhancement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔵 Low Priority (Future Enhancement)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#implementation-plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Implementation Plan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Implementation Plan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-1-customer-essentials-week-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 1: Customer Essentials (Week 1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-customer-experience-week-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 2: Customer Experience (Week 2)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-3-admin-enhancements-week-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 3: Admin Enhancements (Week 3)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-4-admin-complete-week-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 4: Admin Complete (Week 4)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#route-protection-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Route Protection Summary
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Route Protection Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#public-routes-no-auth-required" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Public Routes (No Auth Required)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#guest-routes-guest-token-required" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guest Routes (Guest Token Required)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#customer-routes-customer-jwt-required" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Customer Routes (Customer JWT Required)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#admin-routes-admin-jwt-specific-permission" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Admin Routes (Admin JWT + Specific Permission)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="missing-api-routes-complete-rbac-audit">Missing API Routes - Complete RBAC Audit<a class="headerlink" href="#missing-api-routes-complete-rbac-audit" title="Permanent link">&para;</a></h1>
+<h2 id="what-was-missing-earlier">What Was Missing Earlier<a class="headerlink" href="#what-was-missing-earlier" title="Permanent link">&para;</a></h2>
+<h3 id="product-management-admin-content-team">Product Management (Admin - Content Team)<a class="headerlink" href="#product-management-admin-content-team" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>Missing:</strong>
+- <code>POST /api/admin/products</code> - Create new products
+- <code>GET /api/admin/products</code> - List all products
+- <code>GET /api/admin/products/:id</code> - View single product details
+- <code>DELETE /api/admin/products/:id</code> - Delete products</p>
+<p>✅ <strong>Existed:</strong>
+- <code>PATCH /api/admin/products/:id</code> - Update products (only this one existed)</p>
+<p><strong>Status:</strong> ✅ <strong>FIXED</strong> - All product CRUD endpoints now implemented</p>
+<hr />
+<h2 id="complete-missing-api-routes">Complete Missing API Routes<a class="headerlink" href="#complete-missing-api-routes" title="Permanent link">&para;</a></h2>
+<h3 id="1-customer-cart-management-guestcustomer">1. Customer Cart Management (Guest/Customer)<a class="headerlink" href="#1-customer-cart-management-guestcustomer" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - All cart API routes:</strong>
+- <code>GET /api/cart</code> - Get customer's cart
+- <code>POST /api/cart</code> - Add item to cart
+- <code>PATCH /api/cart/:id</code> - Update cart item quantity
+- <code>DELETE /api/cart/:id</code> - Remove item from cart
+- <code>DELETE /api/cart</code> - Clear entire cart</p>
+<p><strong>Required Permissions:</strong> 
+- Guest: Allowed (uses localStorage)
+- Customer: Allowed (uses database)</p>
+<hr />
+<h3 id="2-customer-wishlist-management-customer-only">2. Customer Wishlist Management (Customer Only)<a class="headerlink" href="#2-customer-wishlist-management-customer-only" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - All wishlist API routes:</strong>
+- <code>GET /api/wishlist</code> - Get customer's wishlist
+- <code>POST /api/wishlist</code> - Add product to wishlist
+- <code>DELETE /api/wishlist/:id</code> - Remove from wishlist
+- <code>GET /api/wishlist/check/:productId</code> - Check if product in wishlist</p>
+<p><strong>Required Permissions:</strong> Customer only (requires authentication)</p>
+<hr />
+<h3 id="3-customer-address-management-customer-only">3. Customer Address Management (Customer Only)<a class="headerlink" href="#3-customer-address-management-customer-only" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - All address API routes:</strong>
+- <code>GET /api/addresses</code> - List customer's addresses
+- <code>POST /api/addresses</code> - Add new address
+- <code>PATCH /api/addresses/:id</code> - Update address
+- <code>DELETE /api/addresses/:id</code> - Delete address
+- <code>PATCH /api/addresses/:id/default</code> - Set default address</p>
+<p><strong>Required Permissions:</strong> Customer only (requires authentication)</p>
+<hr />
+<h3 id="4-customer-reviews-customer-only">4. Customer Reviews (Customer Only)<a class="headerlink" href="#4-customer-reviews-customer-only" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - All review API routes:</strong>
+- <code>GET /api/reviews?productId=:id</code> - Get product reviews
+- <code>POST /api/reviews</code> - Create review (verified purchase)
+- <code>PATCH /api/reviews/:id</code> - Update own review
+- <code>DELETE /api/reviews/:id</code> - Delete own review</p>
+<p><strong>Required Permissions:</strong> Customer only (requires authentication + purchase verification)</p>
+<hr />
+<h3 id="5-customer-orders-customer-only">5. Customer Orders (Customer Only)<a class="headerlink" href="#5-customer-orders-customer-only" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Customer-facing order routes:</strong>
+- <code>GET /api/orders</code> - List customer's orders
+- <code>GET /api/orders/:id</code> - Get order details
+- <code>POST /api/orders</code> - Create order (checkout)
+- <code>PATCH /api/orders/:id/cancel</code> - Cancel order</p>
+<p><strong>Required Permissions:</strong> Customer only (requires authentication)</p>
+<p><strong>Note:</strong> Admin order routes exist, but customer-facing routes are missing</p>
+<hr />
+<h3 id="6-customer-profile-customer-only">6. Customer Profile (Customer Only)<a class="headerlink" href="#6-customer-profile-customer-only" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Profile management routes:</strong>
+- <code>GET /api/profile</code> - Get customer profile
+- <code>PATCH /api/profile</code> - Update customer profile
+- <code>PATCH /api/profile/password</code> - Change password
+- <code>DELETE /api/profile</code> - Delete account</p>
+<p><strong>Required Permissions:</strong> Customer only (requires authentication)</p>
+<hr />
+<h3 id="7-admin-customer-management">7. Admin - Customer Management<a class="headerlink" href="#7-admin-customer-management" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Admin customer routes:</strong>
+- <code>GET /api/admin/customers</code> - List all customers
+- <code>GET /api/admin/customers/:id</code> - Get customer details
+- <code>PATCH /api/admin/customers/:id</code> - Update customer info
+- <code>DELETE /api/admin/customers/:id</code> - Delete customer (GDPR)
+- <code>GET /api/admin/customers/:id/orders</code> - Customer order history
+- <code>GET /api/admin/customers/analytics</code> - Customer analytics</p>
+<p><strong>Required Permissions:</strong> 
+- <code>customers.view</code> - View customers
+- <code>customers.edit</code> - Edit customer info
+- <code>customers.delete</code> - Delete customer (super admin only)</p>
+<hr />
+<h3 id="8-search-filtering-guestcustomer">8. Search &amp; Filtering (Guest/Customer)<a class="headerlink" href="#8-search-filtering-guestcustomer" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Search routes:</strong>
+- <code>GET /api/search?q=query</code> - Search products
+- <code>GET /api/search/suggestions?q=query</code> - Search autocomplete
+- <code>GET /api/filters/categories</code> - Get all categories
+- <code>GET /api/filters/brands</code> - Get all brands
+- <code>GET /api/filters/price-range</code> - Get price range</p>
+<p><strong>Required Permissions:</strong> Public (no auth required)</p>
+<hr />
+<h3 id="9-checkout-process-customerguest">9. Checkout Process (Customer/Guest)<a class="headerlink" href="#9-checkout-process-customerguest" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Checkout routes:</strong>
+- <code>POST /api/checkout/validate</code> - Validate cart items
+- <code>POST /api/checkout/calculate</code> - Calculate totals with tax
+- <code>POST /api/checkout/create-order</code> - Create order
+- <code>POST /api/checkout/guest</code> - Guest checkout</p>
+<p><strong>Required Permissions:</strong> Guest/Customer (guest requires guest token)</p>
+<hr />
+<h3 id="10-admin-inventory-management">10. Admin - Inventory Management<a class="headerlink" href="#10-admin-inventory-management" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Inventory-specific routes:</strong>
+- <code>GET /api/admin/inventory/low-stock</code> - Low stock products
+- <code>PATCH /api/admin/inventory/:productId/adjust</code> - Adjust stock
+- <code>GET /api/admin/inventory/history</code> - Stock history
+- <code>POST /api/admin/inventory/bulk-update</code> - Bulk stock update</p>
+<p><strong>Required Permissions:</strong> <code>products.inventory</code></p>
+<hr />
+<h3 id="11-admin-user-management">11. Admin - User Management<a class="headerlink" href="#11-admin-user-management" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Admin user management:</strong>
+- <code>GET /api/admin/admins</code> - List all admins
+- <code>POST /api/admin/admins</code> - Create new admin
+- <code>GET /api/admin/admins/:id</code> - Get admin details
+- <code>PATCH /api/admin/admins/:id</code> - Update admin
+- <code>DELETE /api/admin/admins/:id</code> - Delete admin
+- <code>PATCH /api/admin/admins/:id/permissions</code> - Update permissions
+- <code>PATCH /api/admin/admins/:id/activate</code> - Activate/deactivate</p>
+<p><strong>Required Permissions:</strong>
+- <code>admins.view</code> - View admins
+- <code>admins.create</code> - Create admins
+- <code>admins.edit</code> - Edit admins
+- <code>admins.delete</code> - Delete admins
+- <code>admins.permissions</code> - Manage permissions</p>
+<hr />
+<h3 id="12-notifications-customeradmin">12. Notifications (Customer/Admin)<a class="headerlink" href="#12-notifications-customeradmin" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Notification routes:</strong>
+- <code>GET /api/notifications</code> - Get user notifications
+- <code>PATCH /api/notifications/:id/read</code> - Mark as read
+- <code>DELETE /api/notifications/:id</code> - Delete notification
+- <code>POST /api/admin/notifications/broadcast</code> - Send broadcast</p>
+<p><strong>Required Permissions:</strong>
+- Customer: Own notifications
+- Admin: <code>notifications.send</code> for broadcast</p>
+<hr />
+<h3 id="13-admin-shipping-labels">13. Admin - Shipping Labels<a class="headerlink" href="#13-admin-shipping-labels" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Shipping label generation:</strong>
+- <code>POST /api/admin/orders/:id/label</code> - Generate shipping label
+- <code>GET /api/admin/orders/:id/label</code> - Get label PDF
+- <code>POST /api/admin/orders/:id/pickup</code> - Schedule pickup</p>
+<p><strong>Required Permissions:</strong> <code>shipping.dispatch</code></p>
+<hr />
+<h3 id="14-coupons-discounts-customeradmin">14. Coupons &amp; Discounts (Customer/Admin)<a class="headerlink" href="#14-coupons-discounts-customeradmin" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Coupon routes:</strong>
+- <code>POST /api/coupons/validate</code> - Validate coupon code
+- <code>GET /api/admin/coupons</code> - List all coupons
+- <code>POST /api/admin/coupons</code> - Create coupon
+- <code>PATCH /api/admin/coupons/:id</code> - Update coupon
+- <code>DELETE /api/admin/coupons/:id</code> - Delete coupon</p>
+<p><strong>Required Permissions:</strong>
+- Customer: Public for validation
+- Admin: <code>coupons.manage</code></p>
+<hr />
+<h3 id="15-tracking-customer">15. Tracking (Customer)<a class="headerlink" href="#15-tracking-customer" title="Permanent link">&para;</a></h3>
+<p>❌ <strong>MISSING - Order tracking:</strong>
+- <code>GET /api/tracking/:orderNumber</code> - Track order (public)
+- <code>GET /api/tracking/:orderNumber/history</code> - Tracking history</p>
+<p><strong>Required Permissions:</strong> Public (anyone with order number)</p>
+<hr />
+<h2 id="summary-by-user-type">Summary by User Type<a class="headerlink" href="#summary-by-user-type" title="Permanent link">&para;</a></h2>
+<h3 id="guest-user-missing-routes-9-categories">Guest User - Missing Routes (9 categories)<a class="headerlink" href="#guest-user-missing-routes-9-categories" title="Permanent link">&para;</a></h3>
+<ol>
+<li>❌ Cart management (localStorage + optional sync)</li>
+<li>❌ Search &amp; filtering</li>
+<li>❌ Guest checkout</li>
+<li>❌ Order tracking (with order number)</li>
+<li>❌ Coupon validation</li>
+</ol>
+<h3 id="customer-user-missing-routes-15-categories">Customer User - Missing Routes (15 categories)<a class="headerlink" href="#customer-user-missing-routes-15-categories" title="Permanent link">&para;</a></h3>
+<ol>
+<li>❌ Cart management (database-backed)</li>
+<li>❌ Wishlist management</li>
+<li>❌ Address management</li>
+<li>❌ Review management</li>
+<li>❌ Order history &amp; details</li>
+<li>❌ Profile management</li>
+<li>❌ Password change</li>
+<li>❌ Account deletion</li>
+<li>❌ Search &amp; filtering</li>
+<li>❌ Checkout process</li>
+<li>❌ Order tracking</li>
+<li>❌ Coupon validation</li>
+<li>❌ Notifications</li>
+<li>❌ Return requests (exists but limited)</li>
+</ol>
+<h3 id="admin-user-missing-routes-12-categories">Admin User - Missing Routes (12 categories)<a class="headerlink" href="#admin-user-missing-routes-12-categories" title="Permanent link">&para;</a></h3>
+<p><strong>Content Team:</strong>
+1. ✅ Product CRUD (NOW COMPLETE)
+2. ❌ Inventory management (bulk operations)
+3. ❌ Category management</p>
+<p><strong>Warehouse Team:</strong>
+1. ✅ Order processing (EXISTS)
+2. ❌ Inventory adjustment logs</p>
+<p><strong>Shipping Team:</strong>
+1. ✅ Shipping updates (EXISTS)
+2. ❌ Label generation
+3. ❌ Pickup scheduling</p>
+<p><strong>Customer Support:</strong>
+1. ✅ Returns/refunds (EXISTS)
+2. ✅ Tickets (EXISTS)
+3. ❌ Customer management</p>
+<p><strong>Finance:</strong>
+1. ✅ Analytics (EXISTS)
+2. ❌ Coupon management</p>
+<p><strong>Super Admin:</strong>
+1. ❌ Admin user management
+2. ❌ Permissions management
+3. ❌ System settings
+4. ❌ Audit logs</p>
+<hr />
+<h2 id="priority-levels">Priority Levels<a class="headerlink" href="#priority-levels" title="Permanent link">&para;</a></h2>
+<h3 id="critical-must-have-for-mvp">🔴 Critical (Must Have for MVP)<a class="headerlink" href="#critical-must-have-for-mvp" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Customer Cart API</strong> - Essential for e-commerce</li>
+<li><strong>Customer Wishlist API</strong> - Standard feature</li>
+<li><strong>Customer Address API</strong> - Required for checkout</li>
+<li><strong>Customer Orders API</strong> - Essential for order history</li>
+<li><strong>Checkout API</strong> - Core checkout functionality</li>
+<li><strong>Search API</strong> - Basic search functionality</li>
+</ol>
+<h3 id="high-priority-important-for-launch">🟡 High Priority (Important for Launch)<a class="headerlink" href="#high-priority-important-for-launch" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Customer Reviews API</strong></li>
+<li><strong>Customer Profile API</strong></li>
+<li><strong>Admin Customer Management</strong></li>
+<li><strong>Order Tracking API</strong></li>
+<li><strong>Coupon Validation API</strong></li>
+</ol>
+<h3 id="medium-priority-post-launch">🟢 Medium Priority (Post-Launch)<a class="headerlink" href="#medium-priority-post-launch" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Notifications API</strong></li>
+<li><strong>Admin Inventory Bulk Operations</strong></li>
+<li><strong>Shipping Label Generation</strong></li>
+<li><strong>Admin User Management</strong></li>
+</ol>
+<h3 id="low-priority-future-enhancement">🔵 Low Priority (Future Enhancement)<a class="headerlink" href="#low-priority-future-enhancement" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Search Suggestions/Autocomplete</strong></li>
+<li><strong>Audit Logs</strong></li>
+<li><strong>System Settings UI</strong></li>
+</ol>
+<hr />
+<h2 id="implementation-plan">Implementation Plan<a class="headerlink" href="#implementation-plan" title="Permanent link">&para;</a></h2>
+<h3 id="phase-1-customer-essentials-week-1">Phase 1: Customer Essentials (Week 1)<a class="headerlink" href="#phase-1-customer-essentials-week-1" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Cart API (CRUD)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Wishlist API (CRUD)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Address API (CRUD)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Orders API (List, View, Create)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Checkout API (Calculate, Create Order)</li>
+</ul>
+<h3 id="phase-2-customer-experience-week-2">Phase 2: Customer Experience (Week 2)<a class="headerlink" href="#phase-2-customer-experience-week-2" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Reviews API (CRUD)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Profile API (View, Update, Password)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Search API (Products, Filters)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tracking API (Public order tracking)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Coupons API (Validation)</li>
+</ul>
+<h3 id="phase-3-admin-enhancements-week-3">Phase 3: Admin Enhancements (Week 3)<a class="headerlink" href="#phase-3-admin-enhancements-week-3" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Customer Management API (View, Edit)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Inventory Bulk Operations</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Shipping Labels</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Notifications System</li>
+</ul>
+<h3 id="phase-4-admin-complete-week-4">Phase 4: Admin Complete (Week 4)<a class="headerlink" href="#phase-4-admin-complete-week-4" title="Permanent link">&para;</a></h3>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Admin User Management</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Permissions Management</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Audit Logs</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> System Configuration</li>
+</ul>
+<hr />
+<h2 id="route-protection-summary">Route Protection Summary<a class="headerlink" href="#route-protection-summary" title="Permanent link">&para;</a></h2>
+<h3 id="public-routes-no-auth-required">Public Routes (No Auth Required)<a class="headerlink" href="#public-routes-no-auth-required" title="Permanent link">&para;</a></h3>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">products</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">products</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">search</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">filters</span><span class="o">/*</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">coupons</span><span class="o">/</span><span class="nx">validate</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">tracking</span><span class="o">/:</span><span class="nx">orderNumber</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">health</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">ready</span>
+</span></code></pre></div>
+<h3 id="guest-routes-guest-token-required">Guest Routes (Guest Token Required)<a class="headerlink" href="#guest-routes-guest-token-required" title="Permanent link">&para;</a></h3>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">auth</span><span class="o">/</span><span class="nx">guest</span><span class="w"> </span><span class="p">(</span><span class="nx">creates</span><span class="w"> </span><span class="nx">guest</span><span class="w"> </span><span class="nx">token</span><span class="p">)</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">checkout</span><span class="o">/</span><span class="nx">guest</span>
+</span></code></pre></div>
+<h3 id="customer-routes-customer-jwt-required">Customer Routes (Customer JWT Required)<a class="headerlink" href="#customer-routes-customer-jwt-required" title="Permanent link">&para;</a></h3>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">cart</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">cart</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">cart</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="o">-</span><span class="w"> </span><span class="nx">DELETE</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">cart</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">wishlist</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">wishlist</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="o">-</span><span class="w"> </span><span class="nx">DELETE</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">wishlist</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">addresses</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">addresses</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">addresses</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="o">-</span><span class="w"> </span><span class="nx">DELETE</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">addresses</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">orders</span>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">orders</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">orders</span>
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">orders</span><span class="o">/:</span><span class="nx">id</span><span class="o">/</span><span class="nx">cancel</span>
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">profile</span>
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">profile</span>
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">reviews</span>
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">reviews</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="o">-</span><span class="w"> </span><span class="nx">DELETE</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">reviews</span><span class="o">/:</span><span class="nx">id</span>
+</span></code></pre></div>
+<h3 id="admin-routes-admin-jwt-specific-permission">Admin Routes (Admin JWT + Specific Permission)<a class="headerlink" href="#admin-routes-admin-jwt-specific-permission" title="Permanent link">&para;</a></h3>
+<div class="language-typescript highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1">// Products (products.view, products.create, products.update, products.delete)</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">products</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">products</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">products</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="o">-</span><span class="w"> </span><span class="nx">DELETE</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">products</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="c1">// Orders (orders.view, orders.process, orders.update_status)</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">orders</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">orders</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="c1">// Customers (customers.view, customers.edit, customers.delete)</span>
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">customers</span>
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">customers</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="o">-</span><span class="w"> </span><span class="nx">DELETE</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">customers</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a>
+</span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a><span class="c1">// Returns (returns.view, returns.approve, refunds.process)</span>
+</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">returns</span>
+</span><span id="__span-3-18"><a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">returns</span><span class="o">/:</span><span class="nx">id</span><span class="o">/</span><span class="nx">approve</span>
+</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">returns</span><span class="o">/:</span><span class="nx">id</span><span class="o">/</span><span class="nx">refund</span>
+</span><span id="__span-3-20"><a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a>
+</span><span id="__span-3-21"><a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a><span class="c1">// Admins (admins.view, admins.create, admins.edit, admins.delete)</span>
+</span><span id="__span-3-22"><a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">admins</span>
+</span><span id="__span-3-23"><a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a><span class="o">-</span><span class="w"> </span><span class="nx">POST</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">admins</span>
+</span><span id="__span-3-24"><a id="__codelineno-3-24" name="__codelineno-3-24" href="#__codelineno-3-24"></a><span class="o">-</span><span class="w"> </span><span class="nx">PATCH</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">admins</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-3-25"><a id="__codelineno-3-25" name="__codelineno-3-25" href="#__codelineno-3-25"></a><span class="o">-</span><span class="w"> </span><span class="nx">DELETE</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">admins</span><span class="o">/:</span><span class="nx">id</span>
+</span><span id="__span-3-26"><a id="__codelineno-3-26" name="__codelineno-3-26" href="#__codelineno-3-26"></a>
+</span><span id="__span-3-27"><a id="__codelineno-3-27" name="__codelineno-3-27" href="#__codelineno-3-27"></a><span class="c1">// Analytics (analytics.view, analytics.finance)</span>
+</span><span id="__span-3-28"><a id="__codelineno-3-28" name="__codelineno-3-28" href="#__codelineno-3-28"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">analytics</span><span class="o">/*</span>
+</span><span id="__span-3-29"><a id="__codelineno-3-29" name="__codelineno-3-29" href="#__codelineno-3-29"></a><span class="o">-</span><span class="w"> </span><span class="nx">GET</span><span class="w"> </span><span class="o">/</span><span class="nx">api</span><span class="o">/</span><span class="nx">admin</span><span class="o">/</span><span class="nx">finance</span><span class="o">/*</span>
+</span></code></pre></div>
+<hr />
+<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Review this audit</strong> - Confirm which routes are needed for MVP</li>
+<li><strong>Prioritize implementation</strong> - Start with Phase 1 (Customer Essentials)</li>
+<li><strong>Create route files</strong> - Use existing admin routes as templates</li>
+<li><strong>Add RBAC checks</strong> - Use <code>verifyAdminPermission()</code>, <code>verifyCustomerAuth()</code></li>
+<li><strong>Test each route</strong> - Ensure proper authorization</li>
+<li><strong>Update documentation</strong> - Add API docs for each new route</li>
+</ol>
+<hr />
+<h2 id="notes">Notes<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Cart can work with localStorage (frontend) or database (backend sync)</li>
+<li>Guest checkout requires minimal customer info (email, phone, address)</li>
+<li>All customer routes should check JWT token</li>
+<li>All admin routes should check JWT + specific permission</li>
+<li>Some routes need transaction handling (orders, refunds)</li>
+<li>Consider rate limiting for public routes (search, tracking)</li>
+<li>Add request validation middleware</li>
+<li>Log all admin actions for audit trail</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Vasudhā Fashion Store
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/Jaicodesn/store" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

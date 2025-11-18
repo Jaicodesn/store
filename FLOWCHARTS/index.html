@@ -1,0 +1,2011 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for Vasudhā e-commerce platform - ethnic and contemporary fashion store">
+      
+      
+        <meta name="author" content="Vasudhā Team">
+      
+      
+        <link rel="canonical" href="https://jaicodesn.github.io/store/FLOWCHARTS/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>System Flowcharts - Vasudhā Store Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#system-flowcharts" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Vasudhā Store Documentation" class="md-header__button md-logo" aria-label="Vasudhā Store Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13a5 5 0 0 1-5-5h2a3 3 0 0 0 3 3 3 3 0 0 0 3-3h2a5 5 0 0 1-5 5m0-10a3 3 0 0 1 3 3H9a3 3 0 0 1 3-3m7 3h-2a5 5 0 0 0-5-5 5 5 0 0 0-5 5H5c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Vasudhā Store Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              System Flowcharts
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Jaicodesn/store" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Jaicodesn/store
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../START_HERE/" class="md-tabs__link">
+          
+  
+  
+  Home
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../QUICKSTART/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Vasudhā Store Documentation" class="md-nav__button md-logo" aria-label="Vasudhā Store Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 13a5 5 0 0 1-5-5h2a3 3 0 0 0 3 3 3 3 0 0 0 3-3h2a5 5 0 0 1-5 5m0-10a3 3 0 0 1 3 3H9a3 3 0 0 1 3-3m7 3h-2a5 5 0 0 0-5-5 5 5 0 0 0-5 5H5c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2"/></svg>
+
+    </a>
+    Vasudhā Store Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Jaicodesn/store" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Jaicodesn/store
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Home
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../START_HERE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../QUICKSTART/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../REQUIREMENTS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requirements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-multi-region-request-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Multi-Region Request Flow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-multi-region-admin-access-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Multi-Region Admin Access Flow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-multi-region-checkout-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Multi-Region Checkout Flow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-region-switching-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Region Switching Flow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-guest-user-journey" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Guest User Journey
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-customer-full-journey" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Customer Full Journey
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-admin-department-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Admin Department Workflows
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Admin Department Workflows">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-content-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Content Team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-warehouse-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Warehouse Team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-shipping-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C. Shipping Team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-customer-support-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Customer Support Team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-finance-team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E. Finance Team
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-permission-verification-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Permission Verification Flow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-order-placement-transaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Order Placement Transaction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-refund-process-transaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Refund Process Transaction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-database-relationships-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Database Relationships Diagram
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-multi-region-database-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Multi-Region Database Architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-admin-multi-region-access-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Admin Multi-Region Access Architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-view-these-flowcharts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to View These Flowcharts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="How to View These Flowcharts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#in-vs-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In VS Code:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#on-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        On GitHub:
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-as-images" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export as Images:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#legend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Legend
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#multi-region-architecture-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Multi-Region Architecture Summary
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Multi-Region Architecture Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#key-multi-region-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Multi-Region Features:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="system-flowcharts">System Flowcharts<a class="headerlink" href="#system-flowcharts" title="Permanent link">&para;</a></h1>
+<p>Visual flowcharts for all user journeys and system processes.</p>
+<hr />
+<h2 id="1-multi-region-request-flow">1. Multi-Region Request Flow<a class="headerlink" href="#1-multi-region-request-flow" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([User Request]) --&gt; Middleware[Next.js Middleware]
+    Middleware --&gt; CheckCookie{Region Cookie&lt;br/&gt;Exists?}
+
+    CheckCookie --&gt;|Yes| UseCookie[Use Cookie Value&lt;br/&gt;vasudha_region]
+    CheckCookie --&gt;|No| DetectRegion[Detect Region]
+
+    DetectRegion --&gt; CheckGeo{Geo-location&lt;br/&gt;Available?}
+    CheckGeo --&gt;|Yes| MapCountry[Map Country to Region:&lt;br/&gt;IN → india&lt;br/&gt;US → us&lt;br/&gt;EU countries → eu]
+    CheckGeo --&gt;|No| CheckLang{Accept-Language&lt;br/&gt;Header?}
+
+    CheckLang --&gt;|Yes| ParseLang[Parse Language&lt;br/&gt;hi → india&lt;br/&gt;en-US → us&lt;br/&gt;de/fr → eu]
+    CheckLang --&gt;|No| UseDefault[Use Default:&lt;br/&gt;india]
+
+    MapCountry --&gt; SetRegion[Set Region]
+    ParseLang --&gt; SetRegion
+    UseDefault --&gt; SetRegion
+    UseCookie --&gt; SetRegion
+
+    SetRegion --&gt; SetCookie[Set Cookie:&lt;br/&gt;vasudha_region&lt;br/&gt;30 days expiry]
+    SetCookie --&gt; SetHeader[Set Header:&lt;br/&gt;x-vasudha-region]
+    SetHeader --&gt; RouteType{Request&lt;br/&gt;Type?}
+
+    RouteType --&gt;|API| APIRoute[API Route Handler]
+    RouteType --&gt;|Page| PageRoute[Page Component]
+
+    APIRoute --&gt; GetDBClient[getPrismaClient region]
+    GetDBClient --&gt; SelectDB{Select&lt;br/&gt;Database}
+    SelectDB --&gt;|india| IndiaDB[(India Database&lt;br/&gt;DATABASE_URL_INDIA)]
+    SelectDB --&gt;|us| USDB[(US Database&lt;br/&gt;DATABASE_URL_US)]
+    SelectDB --&gt;|eu| EUDB[(EU Database&lt;br/&gt;DATABASE_URL_EU)]
+
+    IndiaDB --&gt; ExecuteQuery[Execute Database Query]
+    USDB --&gt; ExecuteQuery
+    EUDB --&gt; ExecuteQuery
+    ExecuteQuery --&gt; ReturnData[Return Region-Specific Data]
+
+    PageRoute --&gt; RegionProvider[RegionProvider Context]
+    RegionProvider --&gt; UseRegion[useRegion Hook]
+    UseRegion --&gt; GetConfig[Get Region Config:&lt;br/&gt;currency, tax, shipping]
+    GetConfig --&gt; RenderUI[Render UI with:&lt;br/&gt;₹/$/€ prices&lt;br/&gt;Region-specific content]
+
+    style Start fill:#e1f5e1
+    style IndiaDB fill:#d1ecf1
+    style USDB fill:#d1ecf1
+    style EUDB fill:#d1ecf1
+    style ReturnData fill:#d4edda
+    style RenderUI fill:#d4edda</code></pre>
+<hr />
+<h2 id="2-multi-region-admin-access-flow">2. Multi-Region Admin Access Flow<a class="headerlink" href="#2-multi-region-admin-access-flow" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([Admin Login]) --&gt; LoginAPI[POST /api/auth/admin/login]
+    LoginAPI --&gt; ValidateCreds{Valid&lt;br/&gt;Credentials?}
+    ValidateCreds --&gt;|No| Unauthorized[401 Unauthorized]
+
+    ValidateCreds --&gt;|Yes| QueryAdmin[(Query Admin:&lt;br/&gt;regionAccess&lt;br/&gt;allowedRegions&lt;br/&gt;primaryRegion)]
+    QueryAdmin --&gt; GenerateJWT[Generate JWT Token with:&lt;br/&gt;admin.id&lt;br/&gt;permissions[]&lt;br/&gt;regionAccess&lt;br/&gt;allowedRegions[]]
+    GenerateJWT --&gt; StoreToken[Store Token in localStorage]
+
+    StoreToken --&gt; Dashboard[Admin Dashboard]
+    Dashboard --&gt; SelectRegion{Select&lt;br/&gt;Region}
+
+    SelectRegion --&gt; CheckAccess{Admin has&lt;br/&gt;region access?}
+
+    CheckAccess --&gt;|GLOBAL| AllowAll[✓ Allow All Regions]
+    CheckAccess --&gt;|REGIONAL| CheckList{Region in&lt;br/&gt;allowedRegions[]?}
+    CheckAccess --&gt;|SINGLE| CheckPrimary{Region =&lt;br/&gt;primaryRegion?}
+
+    CheckList --&gt;|Yes| Allow[✓ Allow Access]
+    CheckList --&gt;|No| Forbidden1[403 Forbidden]
+    CheckPrimary --&gt;|Yes| Allow
+    CheckPrimary --&gt;|No| Forbidden2[403 Forbidden]
+
+    AllowAll --&gt; Allow
+    Allow --&gt; SetRegion[Set Region Cookie]
+    SetRegion --&gt; APIRequest[API Request to Region]
+
+    APIRequest --&gt; VerifyToken[Verify JWT Token]
+    VerifyToken --&gt; ValidToken{Valid&lt;br/&gt;Token?}
+    ValidToken --&gt;|No| Unauthorized2[401 Unauthorized]
+
+    ValidToken --&gt;|Yes| GetRegion[Get Region from Request]
+    GetRegion --&gt; CheckRegionAccess[hasRegionAccess admin, region]
+    CheckRegionAccess --&gt; HasAccess{Has Region&lt;br/&gt;Access?}
+
+    HasAccess --&gt;|No| Forbidden3[403 Forbidden:&lt;br/&gt;Region Access Denied]
+    HasAccess --&gt;|Yes| CheckPermission[Check Permission]
+    CheckPermission --&gt; HasPerm{Has Required&lt;br/&gt;Permission?}
+
+    HasPerm --&gt;|No| Forbidden4[403 Forbidden:&lt;br/&gt;Insufficient Permissions]
+    HasPerm --&gt;|Yes| GetDB[getPrismaClient region]
+    GetDB --&gt; ExecuteQuery[Execute on Region DB]
+    ExecuteQuery --&gt; AuditLog[Log: admin + region + action]
+    AuditLog --&gt; Success[200 Success]
+
+    style Start fill:#e1f5e1
+    style AllowAll fill:#d4edda
+    style Allow fill:#d4edda
+    style Success fill:#d4edda
+    style Unauthorized fill:#f8d7da
+    style Unauthorized2 fill:#f8d7da
+    style Forbidden1 fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style Forbidden4 fill:#f8d7da</code></pre>
+<hr />
+<h2 id="3-multi-region-checkout-flow">3. Multi-Region Checkout Flow<a class="headerlink" href="#3-multi-region-checkout-flow" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([Customer Checkout]) --&gt; GetRegion[Get Region from Cookie]
+    GetRegion --&gt; LoadCart[Load Cart Items]
+    LoadCart --&gt; ValidateStock{All Items&lt;br/&gt;In Stock?}
+    ValidateStock --&gt;|No| OutOfStock[Show Out of Stock Error]
+
+    ValidateStock --&gt;|Yes| CalcSubtotal[Calculate Subtotal&lt;br/&gt;from Cart Items]
+    CalcSubtotal --&gt; GetAddress[Get Shipping Address]
+    GetAddress --&gt; SelectShipping[Select Shipping Method:&lt;br/&gt;standard/express]
+
+    SelectShipping --&gt; CalcShipping[Calculate Shipping]
+    CalcShipping --&gt; GetWarehouses[getWarehousesForRegion region]
+    GetWarehouses --&gt; FindNearest[Find Nearest Warehouse:&lt;br/&gt;Haversine formula]
+    FindNearest --&gt; CalcDistance[Calculate Distance km]
+    CalcDistance --&gt; ApplyRates{Apply Shipping Rates}
+
+    ApplyRates --&gt;|india| IndiaRates[₹30 base + ₹0.50-1.50/km&lt;br/&gt;Free shipping ≥ ₹500]
+    ApplyRates --&gt;|us| USRates[$5 base + $0.08-0.15/km&lt;br/&gt;Free shipping ≥ $50]
+    ApplyRates --&gt;|eu| EURates[€4 base + €0.07-0.13/km&lt;br/&gt;Free shipping ≥ €40]
+
+    IndiaRates --&gt; CheckFree{Meets Free&lt;br/&gt;Shipping?}
+    USRates --&gt; CheckFree
+    EURates --&gt; CheckFree
+
+    CheckFree --&gt;|Yes| ZeroShipping[Shipping = 0]
+    CheckFree --&gt;|No| CalcShippingCost[Apply Shipping Cost]
+
+    ZeroShipping --&gt; CalcTax[Calculate Tax]
+    CalcShippingCost --&gt; CalcTax
+
+    CalcTax --&gt; TaxSystem{Tax System}
+    TaxSystem --&gt;|india| CalcGST[Calculate GST:&lt;br/&gt;12% or 18% based on price&lt;br/&gt;CGST + SGST or IGST]
+    TaxSystem --&gt;|us| CalcSalesTax[Calculate Sales Tax:&lt;br/&gt;0-10% by state]
+    TaxSystem --&gt;|eu| CalcVAT[Calculate VAT:&lt;br/&gt;17-27% by country]
+
+    CalcGST --&gt; TotalCalc[Calculate Total:&lt;br/&gt;subtotal + shipping + tax]
+    CalcSalesTax --&gt; TotalCalc
+    CalcVAT --&gt; TotalCalc
+
+    TotalCalc --&gt; FormatPrices[Format Prices:&lt;br/&gt;₹ for india&lt;br/&gt;$ for us&lt;br/&gt;€ for eu]
+    FormatPrices --&gt; DisplayCheckout[Display Checkout Summary]
+
+    DisplayCheckout --&gt; PaymentMethod{Payment&lt;br/&gt;Method}
+    PaymentMethod --&gt;|COD| ValidateCOD{COD Available&lt;br/&gt;in Region?}
+    PaymentMethod --&gt;|Card/UPI| CreateIntent[Create Payment Intent]
+
+    ValidateCOD --&gt;|Yes| PlaceOrder[Place Order]
+    ValidateCOD --&gt;|No| CODError[COD Not Available]
+    CreateIntent --&gt; PlaceOrder
+
+    PlaceOrder --&gt; GetDBClient[getPrismaClient region]
+    GetDBClient --&gt; StartTxn[BEGIN TRANSACTION]
+    StartTxn --&gt; InsertOrder[(Insert Order in&lt;br/&gt;Region-Specific DB)]
+    InsertOrder --&gt; InsertItems[(Insert OrderItems)]
+    InsertItems --&gt; UpdateStock[(Update Product.stock)]
+    UpdateStock --&gt; UpdateCustomer[(Update Customer Stats)]
+    UpdateCustomer --&gt; Commit[COMMIT]
+    Commit --&gt; Success[Order Placed Successfully]
+
+    style Start fill:#e1f5e1
+    style Success fill:#d4edda
+    style OutOfStock fill:#f8d7da
+    style CODError fill:#f8d7da
+    style StartTxn fill:#fff3cd</code></pre>
+<hr />
+<h2 id="4-region-switching-flow">4. Region Switching Flow<a class="headerlink" href="#4-region-switching-flow" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([User Switches Region]) --&gt; TriggerSwitch[Click Region Selector]
+    TriggerSwitch --&gt; SelectNew[Select New Region:&lt;br/&gt;India/US/EU]
+
+    SelectNew --&gt; SetCookie[Update Cookie:&lt;br/&gt;vasudha_region=new_region]
+    SetCookie --&gt; CheckUserType{User&lt;br/&gt;Type?}
+
+    CheckUserType --&gt;|Guest| RefreshPage[Refresh Page]
+    CheckUserType --&gt;|Logged In| HasOrders{Has Orders&lt;br/&gt;in Current Region?}
+
+    HasOrders --&gt;|Yes| ShowWarning[Show Warning:&lt;br/&gt;You have active orders in X&lt;br/&gt;Switch anyway?]
+    ShowWarning --&gt; UserConfirm{User&lt;br/&gt;Confirms?}
+    UserConfirm --&gt;|No| CancelSwitch[Cancel Region Switch]
+    UserConfirm --&gt;|Yes| ProceedSwitch[Proceed with Switch]
+
+    HasOrders --&gt;|No| ProceedSwitch
+
+    ProceedSwitch --&gt; ClearCart[Clear Local Cart:&lt;br/&gt;Different region = different products]
+    ClearCart --&gt; UpdateRegion[Update Region Context]
+    UpdateRegion --&gt; RefetchData[Refetch Data from New Region]
+
+    RefetchData --&gt; NewDBClient[getPrismaClient newRegion]
+    NewDBClient --&gt; LoadProducts[(Load Products from&lt;br/&gt;New Region Database)]
+    LoadProducts --&gt; LoadUserData[(Load User Data from&lt;br/&gt;New Region if exists)]
+    LoadUserData --&gt; UpdatePrices[Update All Prices:&lt;br/&gt;Currency + Format]
+
+    UpdatePrices --&gt; UpdateTax[Update Tax System:&lt;br/&gt;GST/Sales Tax/VAT]
+    UpdateTax --&gt; UpdateShipping[Update Shipping Config:&lt;br/&gt;Warehouses + Rates]
+    UpdateShipping --&gt; ReRender[Re-render UI]
+    ReRender --&gt; ShowNotification[Show: Region switched to X&lt;br/&gt;Prices now in currency]
+
+    RefreshPage --&gt; NewDBClient
+    CancelSwitch --&gt; End([Stay in Current Region])
+    ShowNotification --&gt; End
+
+    style Start fill:#e1f5e1
+    style End fill:#d4edda
+    style ShowWarning fill:#fff3cd
+    style ClearCart fill:#f8d7da</code></pre>
+<hr />
+<h2 id="5-guest-user-journey">5. Guest User Journey<a class="headerlink" href="#5-guest-user-journey" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([Guest Visits Website]) --&gt; Browse[Browse Products]
+    Browse --&gt; ViewProduct[View Product Details]
+    ViewProduct --&gt; |Query| ProductDB[(Product Table)]
+    ProductDB --&gt; DisplayProduct[Display: Images, Price, Stock]
+
+    DisplayProduct --&gt; AddCart{Add to Cart?}
+    AddCart --&gt;|Yes| LocalStorage[Store in localStorage&lt;br/&gt;vasudha_cart]
+    AddCart --&gt;|No| Browse
+    LocalStorage --&gt; MoreShopping{Continue Shopping?}
+    MoreShopping --&gt;|Yes| Browse
+    MoreShopping --&gt;|No| Checkout[Go to Checkout]
+
+    Checkout --&gt; GuestDecision{Checkout Option?}
+
+    GuestDecision --&gt;|Continue as Guest| GuestAPI[POST /api/auth/guest]
+    GuestAPI --&gt; CreateUser[Create User&lt;br/&gt;role=GUEST&lt;br/&gt;password=null]
+    CreateUser --&gt; CreateCustomer[Create Customer&lt;br/&gt;isGuest=true&lt;br/&gt;guestExpiry=7days]
+    CreateCustomer --&gt; GuestJWT[Return JWT Token&lt;br/&gt;24h expiry]
+    GuestJWT --&gt; PlaceOrder[Place Order]
+
+    GuestDecision --&gt;|Sign Up| SignupAPI[POST /api/auth/signup]
+    SignupAPI --&gt; CreateRegUser[Create User&lt;br/&gt;role=CUSTOMER]
+    CreateRegUser --&gt; CreateRegCustomer[Create Customer&lt;br/&gt;isGuest=false]
+    CreateRegCustomer --&gt; MigrateCart[Migrate Cart&lt;br/&gt;localStorage → DB]
+    MigrateCart --&gt; RegJWT[Return JWT + User Data]
+    RegJWT --&gt; PlaceOrder
+
+    PlaceOrder --&gt; CreateOrder[Create Order Record]
+    CreateOrder --&gt; OrderItems[Create OrderItems]
+    OrderItems --&gt; UpdateStock[Update Product Stock]
+    UpdateStock --&gt; EmailConf[Send Email Confirmation]
+    EmailConf --&gt; End([Order Completed])
+
+    style Start fill:#e1f5e1
+    style End fill:#e1f5e1
+    style LocalStorage fill:#fff3cd
+    style ProductDB fill:#d1ecf1
+    style CreateOrder fill:#f8d7da</code></pre>
+<hr />
+<h2 id="6-customer-full-journey">6. Customer Full Journey<a class="headerlink" href="#6-customer-full-journey" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([Customer Login]) --&gt; LoginAPI[POST /api/auth/login]
+    LoginAPI --&gt; ValidateUser{Valid&lt;br/&gt;Credentials?}
+    ValidateUser --&gt;|No| LoginFail[Return 401 Error]
+    LoginFail --&gt; Start
+
+    ValidateUser --&gt;|Yes| QueryUser[(Query User + Customer)]
+    QueryUser --&gt; CheckRole{Role =&lt;br/&gt;CUSTOMER?}
+    CheckRole --&gt;|No| LoginFail
+    CheckRole --&gt;|Yes| GenerateJWT[Generate JWT Token&lt;br/&gt;+ Customer Data]
+    GenerateJWT --&gt; StoreLocal[Store in localStorage&lt;br/&gt;vasudha_token&lt;br/&gt;vasudha_user]
+
+    StoreLocal --&gt; Dashboard[Customer Dashboard]
+
+    Dashboard --&gt; Action{Choose Action}
+
+    Action --&gt;|Browse| BrowseProducts[Browse Products]
+    BrowseProducts --&gt; ProductQuery[(Query Products&lt;br/&gt;Filter by category)]
+    ProductQuery --&gt; DisplayProducts[Display Products]
+    DisplayProducts --&gt; AddToCart[Add to Cart]
+    AddToCart --&gt; CartStore[Store in localStorage&lt;br/&gt;+ dispatch cartUpdated]
+    CartStore --&gt; Dashboard
+
+    Action --&gt;|Wishlist| AddWishlist[Add to Wishlist]
+    AddWishlist --&gt; WishlistAPI[POST /api/wishlist]
+    WishlistAPI --&gt; WishlistDB[(Insert into&lt;br/&gt;Wishlist table)]
+    WishlistDB --&gt; Dashboard
+
+    Action --&gt;|Review| WriteReview[Write Review]
+    WriteReview --&gt; ReviewAPI[POST /api/reviews]
+    ReviewAPI --&gt; ReviewDB[(Insert into&lt;br/&gt;Review table)]
+    ReviewDB --&gt; Dashboard
+
+    Action --&gt;|Checkout| CheckoutFlow[Checkout Process]
+
+    CheckoutFlow --&gt; ViewCart[View Cart]
+    ViewCart --&gt; Calculate[Calculate:&lt;br/&gt;Subtotal + GST 18%&lt;br/&gt;+ Shipping]
+    Calculate --&gt; SelectAddr{Have&lt;br/&gt;Address?}
+
+    SelectAddr --&gt;|No| AddAddress[Add New Address]
+    AddAddress --&gt; AddressAPI[POST /api/address]
+    AddressAPI --&gt; AddressDB[(Insert into&lt;br/&gt;Address table)]
+    AddressDB --&gt; PaymentMethod
+
+    SelectAddr --&gt;|Yes| SelectExisting[Select Existing Address]
+    SelectExisting --&gt; AddressQuery[(Query Addresses)]
+    AddressQuery --&gt; PaymentMethod[Choose Payment Method]
+
+    PaymentMethod --&gt; PaymentType{Payment&lt;br/&gt;Type?}
+    PaymentType --&gt;|Card/UPI| CreateIntent[POST /api/payment/create-intent]
+    PaymentType --&gt;|COD| DirectOrder[Skip Payment Intent]
+
+    CreateIntent --&gt; PlaceOrder[Place Order]
+    DirectOrder --&gt; PlaceOrder
+
+    PlaceOrder --&gt; Transaction[Start Transaction]
+    Transaction --&gt; InsertOrder[(Insert Order)]
+    InsertOrder --&gt; InsertItems[(Insert OrderItems)]
+    InsertItems --&gt; UpdateProdStock[(Update Product.stock)]
+    UpdateProdStock --&gt; UpdateCustomer[(Update Customer:&lt;br/&gt;totalSpent&lt;br/&gt;orderCount&lt;br/&gt;loyaltyPoints)]
+    UpdateCustomer --&gt; ClearCart[(Clear CartItems)]
+    ClearCart --&gt; CommitTxn[Commit Transaction]
+    CommitTxn --&gt; SendEmail[Send Order Confirmation]
+    SendEmail --&gt; OrderPlaced[Order Placed Successfully]
+
+    OrderPlaced --&gt; PostOrder{Post-Order&lt;br/&gt;Action}
+
+    PostOrder --&gt;|Track| TrackOrder[Track Order Status]
+    TrackOrder --&gt; OrderAPI[GET /api/orders/id]
+    OrderAPI --&gt; OrderQuery[(Query Order&lt;br/&gt;+ OrderItems)]
+    OrderQuery --&gt; ShowStatus[Show: Status&lt;br/&gt;Tracking Number&lt;br/&gt;Carrier]
+
+    PostOrder --&gt;|Return| RequestReturn[Request Return]
+    RequestReturn --&gt; ReturnAPI[POST /api/returns]
+    ReturnAPI --&gt; ReturnDB[(Insert into&lt;br/&gt;Return table&lt;br/&gt;status=REQUESTED)]
+    ReturnDB --&gt; NotifyAdmin[Notify Admin]
+
+    PostOrder --&gt;|History| ViewHistory[View Order History]
+    ViewHistory --&gt; HistoryQuery[(Query Orders&lt;br/&gt;by customerId)]
+    HistoryQuery --&gt; DisplayHistory[Display Order List]
+
+    style Start fill:#e1f5e1
+    style Transaction fill:#fff3cd
+    style OrderPlaced fill:#d4edda</code></pre>
+<hr />
+<h2 id="7-admin-department-workflows">7. Admin Department Workflows<a class="headerlink" href="#7-admin-department-workflows" title="Permanent link">&para;</a></h2>
+<h3 id="a-content-team">A. Content Team<a class="headerlink" href="#a-content-team" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    Start([Content Admin Login]) --&gt; Auth[JWT with permissions:&lt;br/&gt;products.view&lt;br/&gt;products.create&lt;br/&gt;products.update&lt;br/&gt;products.delete&lt;br/&gt;products.inventory]
+    Auth --&gt; Dashboard[Content Dashboard]
+
+    Dashboard --&gt; Action{Choose Action}
+
+    Action --&gt;|View Products| ViewAPI[GET /api/admin/products]
+    ViewAPI --&gt; CheckPerm1{Has&lt;br/&gt;products.view?}
+    CheckPerm1 --&gt;|No| Forbidden1[403 Forbidden]
+    CheckPerm1 --&gt;|Yes| QueryProducts[(Query All Products&lt;br/&gt;Filter by category, stock)]
+    QueryProducts --&gt; DisplayList[Display Product List]
+
+    Action --&gt;|View Single Product| GetAPI[GET /api/admin/products/id]
+    GetAPI --&gt; CheckPerm2{Has&lt;br/&gt;products.view?}
+    CheckPerm2 --&gt;|No| Forbidden2[403 Forbidden]
+    CheckPerm2 --&gt;|Yes| GetProduct[(Query Product Details&lt;br/&gt;Include reviews, orders)]
+    GetProduct --&gt; DisplayDetail[Display Product Details]
+
+    Action --&gt;|Create Product| CreateFlow[Create New Product]
+    CreateFlow --&gt; CreateAPI[POST /api/admin/products]
+    CreateAPI --&gt; CheckPerm3{Has&lt;br/&gt;products.create?}
+    CheckPerm3 --&gt;|No| Forbidden3[403 Forbidden]
+    CheckPerm3 --&gt;|Yes| ValidateCreate[Validate Required Fields:&lt;br/&gt;name, price, SKU, etc.]
+    ValidateCreate --&gt; CheckSKU{SKU&lt;br/&gt;Unique?}
+    CheckSKU --&gt;|No| SKUError[409 SKU Already Exists]
+    CheckSKU --&gt;|Yes| CreateDB[(INSERT Product:&lt;br/&gt;all fields)]
+    CreateDB --&gt; Success1[201 Created]
+
+    Action --&gt;|Update Product| UpdateFlow[Update Product]
+    UpdateFlow --&gt; UpdateAPI[PATCH /api/admin/products/id]
+    UpdateAPI --&gt; CheckPerm4{Has&lt;br/&gt;products.update?}
+    CheckPerm4 --&gt;|No| Forbidden4[403 Forbidden]
+    CheckPerm4 --&gt;|Yes| ValidateUpdate[Validate Input]
+    ValidateUpdate --&gt; CheckInvFields{Updating&lt;br/&gt;stock fields?}
+    CheckInvFields --&gt;|Yes| CheckInvPerm{Has&lt;br/&gt;products.inventory?}
+    CheckInvPerm --&gt;|No| Forbidden5[403 No Inventory Permission]
+    CheckInvPerm --&gt;|Yes| UpdateDB[(UPDATE Product:&lt;br/&gt;name, description&lt;br/&gt;images, price, stock)]
+    CheckInvFields --&gt;|No| UpdateDB
+    UpdateDB --&gt; Success2[200 Success]
+
+    Action --&gt;|Delete Product| DeleteFlow[Delete Product]
+    DeleteFlow --&gt; DeleteAPI[DELETE /api/admin/products/id]
+    DeleteAPI --&gt; CheckPerm5{Has&lt;br/&gt;products.delete?}
+    CheckPerm5 --&gt;|No| Forbidden6[403 Forbidden]
+    CheckPerm5 --&gt;|Yes| CheckOrders{Product has&lt;br/&gt;orders?}
+    CheckOrders --&gt;|Yes| DeleteError[400 Cannot Delete:&lt;br/&gt;Product has orders]
+    CheckOrders --&gt;|No| DeleteDB[(DELETE Product&lt;br/&gt;Cascade: reviews, cart)]
+    DeleteDB --&gt; Success3[200 Deleted]
+
+    Action --&gt;|Manage Inventory| InvFlow[Update Inventory Only]
+    InvFlow --&gt; InvAPI[PATCH /api/admin/products/id]
+    InvAPI --&gt; CheckPerm6{Has&lt;br/&gt;products.inventory?}
+    CheckPerm6 --&gt;|No| Forbidden7[403 Forbidden]
+    CheckPerm6 --&gt;|Yes| UpdateInv[(UPDATE:&lt;br/&gt;stock, lowStockAlert)]
+    UpdateInv --&gt; Success4[200 Success]
+
+    style Start fill:#e1f5e1
+    style Forbidden1 fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style Forbidden4 fill:#f8d7da
+    style Forbidden5 fill:#f8d7da
+    style Forbidden6 fill:#f8d7da
+    style Forbidden7 fill:#f8d7da
+    style SKUError fill:#f8d7da
+    style DeleteError fill:#f8d7da
+    style Success1 fill:#d4edda
+    style Success2 fill:#d4edda
+    style Success3 fill:#d4edda
+    style Success4 fill:#d4edda</code></pre>
+<h3 id="b-warehouse-team">B. Warehouse Team<a class="headerlink" href="#b-warehouse-team" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    Start([Warehouse Admin Login]) --&gt; Auth[JWT with permissions:&lt;br/&gt;orders.process&lt;br/&gt;orders.view]
+    Auth --&gt; Dashboard[Warehouse Dashboard]
+
+    Dashboard --&gt; ViewOrders[View Pending Orders]
+    ViewOrders --&gt; OrderAPI[GET /api/admin/orders?status=PENDING]
+    OrderAPI --&gt; CheckPerm1{Has&lt;br/&gt;orders.view?}
+    CheckPerm1 --&gt;|No| Forbidden[403 Forbidden]
+    CheckPerm1 --&gt;|Yes| QueryOrders[(Query Orders:&lt;br/&gt;status=PENDING&lt;br/&gt;include items + customer)]
+    QueryOrders --&gt; DisplayOrders[Display Order List]
+
+    DisplayOrders --&gt; SelectOrder[Select Order to Process]
+    SelectOrder --&gt; ProcessAPI[PATCH /api/admin/orders/id/warehouse]
+    ProcessAPI --&gt; CheckPerm2{Has&lt;br/&gt;orders.process?}
+    CheckPerm2 --&gt;|No| Forbidden2[403 Forbidden]
+
+    CheckPerm2 --&gt;|Yes| VerifyStock[Verify Stock Availability]
+    VerifyStock --&gt; StockQuery[(Query Product.stock&lt;br/&gt;for all items)]
+    StockQuery --&gt; StockCheck{Stock&lt;br/&gt;Available?}
+    StockCheck --&gt;|No| StockError[Return 400:&lt;br/&gt;Insufficient Stock]
+
+    StockCheck --&gt;|Yes| PickPack[Pick &amp; Pack Items]
+    PickPack --&gt; UpdateStatus[(Update Order:&lt;br/&gt;status=PROCESSING&lt;br/&gt;notes=picked_packed)]
+    UpdateStatus --&gt; AuditLog[Log Action:&lt;br/&gt;warehouse_admin + time]
+    AuditLog --&gt; NotifyShipping[Notify Shipping Team]
+    NotifyShipping --&gt; Success[200 Success]
+
+    Success --&gt; ReadyToShip{Mark Ready&lt;br/&gt;to Ship?}
+    ReadyToShip --&gt;|Yes| StatusAPI[PATCH /api/admin/orders/id/status]
+    StatusAPI --&gt; CheckPerm3{Has&lt;br/&gt;orders.update_status?}
+    CheckPerm3 --&gt;|No| Forbidden3[403 Forbidden]
+    CheckPerm3 --&gt;|Yes| UpdateReady[(Update:&lt;br/&gt;status=PROCESSING)]
+    UpdateReady --&gt; Success2[200 Success]
+
+    ReadyToShip --&gt;|No| Dashboard
+
+    style Start fill:#e1f5e1
+    style Forbidden fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style StockError fill:#f8d7da
+    style Success fill:#d4edda
+    style Success2 fill:#d4edda</code></pre>
+<h3 id="c-shipping-team">C. Shipping Team<a class="headerlink" href="#c-shipping-team" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    Start([Shipping Admin Login]) --&gt; Auth[JWT with permissions:&lt;br/&gt;shipping.update&lt;br/&gt;shipping.dispatch]
+    Auth --&gt; Dashboard[Shipping Dashboard]
+
+    Dashboard --&gt; ViewReady[View Orders Ready to Ship]
+    ViewReady --&gt; OrderAPI[GET /api/admin/orders?status=PROCESSING]
+    OrderAPI --&gt; CheckPerm1{Has&lt;br/&gt;shipping.view?}
+    CheckPerm1 --&gt;|No| Forbidden[403 Forbidden]
+    CheckPerm1 --&gt;|Yes| QueryOrders[(Query Orders:&lt;br/&gt;status=PROCESSING&lt;br/&gt;include customer)]
+    QueryOrders --&gt; DisplayOrders[Display Orders]
+
+    DisplayOrders --&gt; SelectOrder[Select Order]
+    SelectOrder --&gt; AddTracking[Add Tracking Info]
+    AddTracking --&gt; ShipAPI[PATCH /api/admin/orders/id/shipping]
+    ShipAPI --&gt; CheckPerm2{Has&lt;br/&gt;shipping.update?}
+    CheckPerm2 --&gt;|No| Forbidden2[403 Forbidden]
+
+    CheckPerm2 --&gt;|Yes| ValidateInput[Validate:&lt;br/&gt;trackingNumber&lt;br/&gt;carrier]
+    ValidateInput --&gt; UpdateShipping[(Update Order:&lt;br/&gt;trackingNumber&lt;br/&gt;carrier&lt;br/&gt;status=SHIPPED)]
+    UpdateShipping --&gt; SendEmail[Send Tracking Email&lt;br/&gt;to Customer]
+    SendEmail --&gt; AuditLog[Log Action:&lt;br/&gt;shipping_admin + time]
+    AuditLog --&gt; Success[200 Success]
+
+    Success --&gt; MoreOrders{Process&lt;br/&gt;More Orders?}
+    MoreOrders --&gt;|Yes| Dashboard
+    MoreOrders --&gt;|No| DeliveryUpdate[Update Delivery Status]
+
+    DeliveryUpdate --&gt; DeliveryAPI[PATCH /api/admin/orders/id/status]
+    DeliveryAPI --&gt; CheckPerm3{Has&lt;br/&gt;shipping.update?}
+    CheckPerm3 --&gt;|No| Forbidden3[403 Forbidden]
+    CheckPerm3 --&gt;|Yes| MarkDelivered[(Update:&lt;br/&gt;status=DELIVERED)]
+    MarkDelivered --&gt; SendDeliveryEmail[Send Delivery Confirmation]
+    SendDeliveryEmail --&gt; Success2[200 Success]
+    Success2 --&gt; End([Done])
+
+    style Start fill:#e1f5e1
+    style End fill:#e1f5e1
+    style Forbidden fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style Success fill:#d4edda
+    style Success2 fill:#d4edda</code></pre>
+<h3 id="d-customer-support-team">D. Customer Support Team<a class="headerlink" href="#d-customer-support-team" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    Start([Support Admin Login]) --&gt; Auth[JWT with permissions:&lt;br/&gt;returns.approve&lt;br/&gt;refunds.process&lt;br/&gt;tickets.reply]
+    Auth --&gt; Dashboard[Support Dashboard]
+
+    Dashboard --&gt; Action{Choose Action}
+
+    Action --&gt;|View Returns| ViewReturns[View Return Requests]
+    ViewReturns --&gt; ReturnAPI[GET /api/admin/returns?status=REQUESTED]
+    ReturnAPI --&gt; CheckPerm1{Has&lt;br/&gt;returns.view?}
+    CheckPerm1 --&gt;|No| Forbidden1[403 Forbidden]
+    CheckPerm1 --&gt;|Yes| QueryReturns[(Query Returns:&lt;br/&gt;include order + items)]
+    QueryReturns --&gt; DisplayReturns[Display Return List]
+
+    DisplayReturns --&gt; ReviewReturn[Review Return Request]
+    ReviewReturn --&gt; Decision{Approve&lt;br/&gt;or Reject?}
+
+    Decision --&gt;|Approve| ApproveAPI[POST /api/admin/returns/id/approve]
+    ApproveAPI --&gt; CheckPerm2{Has&lt;br/&gt;returns.approve?}
+    CheckPerm2 --&gt;|No| Forbidden2[403 Forbidden]
+    CheckPerm2 --&gt;|Yes| UpdateApprove[(Update Return:&lt;br/&gt;status=APPROVED&lt;br/&gt;approvedAt=now)]
+    UpdateApprove --&gt; EmailApprove[Email Customer:&lt;br/&gt;Return Approved]
+    EmailApprove --&gt; ProcessRefund[Process Refund?]
+
+    Decision --&gt;|Reject| RejectAPI[POST /api/admin/returns/id/reject]
+    RejectAPI --&gt; CheckPerm3{Has&lt;br/&gt;returns.reject?}
+    CheckPerm3 --&gt;|No| Forbidden3[403 Forbidden]
+    CheckPerm3 --&gt;|Yes| UpdateReject[(Update Return:&lt;br/&gt;status=REJECTED)]
+    UpdateReject --&gt; EmailReject[Email Customer:&lt;br/&gt;Return Rejected]
+    EmailReject --&gt; Dashboard
+
+    ProcessRefund --&gt; RefundAPI[POST /api/admin/returns/id/refund]
+    RefundAPI --&gt; CheckPerm4{Has&lt;br/&gt;refunds.process?}
+    CheckPerm4 --&gt;|No| Forbidden4[403 Forbidden]
+    CheckPerm4 --&gt;|Yes| StartTxn[Start Transaction]
+
+    StartTxn --&gt; PaymentGateway[Process Payment&lt;br/&gt;Gateway Refund]
+    PaymentGateway --&gt; UpdateReturn[(Update Return:&lt;br/&gt;status=REFUNDED&lt;br/&gt;refundedAt=now)]
+    UpdateReturn --&gt; UpdateOrder[(Update Order:&lt;br/&gt;paymentStatus=REFUNDED)]
+    UpdateOrder --&gt; RestoreStock[(Update Product:&lt;br/&gt;stock += quantity)]
+    RestoreStock --&gt; CommitTxn[Commit Transaction]
+    CommitTxn --&gt; EmailRefund[Email Customer:&lt;br/&gt;Refund Processed]
+    EmailRefund --&gt; Success[200 Success]
+
+    Action --&gt;|View Customer| CustomerAPI[GET /api/admin/customers/id]
+    CustomerAPI --&gt; CheckPerm5{Has&lt;br/&gt;customers.view?}
+    CheckPerm5 --&gt;|No| Forbidden5[403 Forbidden]
+    CheckPerm5 --&gt;|Yes| QueryCustomer[(Query Customer:&lt;br/&gt;include orders&lt;br/&gt;addresses, reviews)]
+    QueryCustomer --&gt; DisplayProfile[Display Customer Profile]
+
+    style Start fill:#e1f5e1
+    style Forbidden1 fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style Forbidden4 fill:#f8d7da
+    style Forbidden5 fill:#f8d7da
+    style Success fill:#d4edda
+    style StartTxn fill:#fff3cd</code></pre>
+<h3 id="e-finance-team">E. Finance Team<a class="headerlink" href="#e-finance-team" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    Start([Finance Admin Login]) --&gt; Auth[JWT with permissions:&lt;br/&gt;analytics.finance&lt;br/&gt;analytics.export]
+    Auth --&gt; Dashboard[Finance Dashboard]
+
+    Dashboard --&gt; Action{Choose Action}
+
+    Action --&gt;|Revenue Report| RevenueAPI[GET /api/admin/finance/revenue?period=monthly]
+    RevenueAPI --&gt; CheckPerm1{Has&lt;br/&gt;analytics.finance?}
+    CheckPerm1 --&gt;|No| Forbidden1[403 Forbidden]
+    CheckPerm1 --&gt;|Yes| AggregateRevenue[(Aggregate Orders:&lt;br/&gt;paymentStatus=PAID&lt;br/&gt;_sum total)]
+    AggregateRevenue --&gt; CalcRevenue[Calculate:&lt;br/&gt;Total Revenue&lt;br/&gt;by Period]
+    CalcRevenue --&gt; DisplayRevenue[Display Revenue Chart]
+
+    Action --&gt;|Financial Report| ReportAPI[GET /api/admin/finance/report?start=date&amp;end=date]
+    ReportAPI --&gt; CheckPerm2{Has&lt;br/&gt;analytics.finance?}
+    CheckPerm2 --&gt;|No| Forbidden2[403 Forbidden]
+    CheckPerm2 --&gt;|Yes| QueryData[Query Multiple Tables]
+
+    QueryData --&gt; GetRevenue[(Get Total Revenue&lt;br/&gt;Order._sum.total)]
+    GetRevenue --&gt; GetTax[(Get Total Tax&lt;br/&gt;Order._sum.tax)]
+    GetTax --&gt; GetRefunds[(Get Total Refunds&lt;br/&gt;Return._sum.refundAmount)]
+    GetRefunds --&gt; GetPayments[(Get Payment Methods&lt;br/&gt;Order.groupBy paymentMethod)]
+    GetPayments --&gt; Calculate[Calculate:&lt;br/&gt;Net Revenue&lt;br/&gt;Profit Margins&lt;br/&gt;Order Count]
+    Calculate --&gt; DisplayReport[Display Financial Report]
+
+    Action --&gt;|Export Data| ExportAPI[GET /api/admin/finance/export?format=csv]
+    ExportAPI --&gt; CheckPerm3{Has&lt;br/&gt;analytics.export?}
+    CheckPerm3 --&gt;|No| Forbidden3[403 Forbidden]
+    CheckPerm3 --&gt;|Yes| QueryExport[(Query Order Data&lt;br/&gt;with filters)]
+    QueryExport --&gt; GenerateCSV[Generate CSV File]
+    GenerateCSV --&gt; Download[Download:&lt;br/&gt;financial_report.csv]
+
+    Action --&gt;|Sales Analytics| SalesAPI[GET /api/admin/finance/sales]
+    SalesAPI --&gt; CheckPerm4{Has&lt;br/&gt;analytics.view?}
+    CheckPerm4 --&gt;|No| Forbidden4[403 Forbidden]
+    CheckPerm4 --&gt;|Yes| AggregateSales[(Aggregate:&lt;br/&gt;Total Sales&lt;br/&gt;Order Count&lt;br/&gt;Average Order Value)]
+    AggregateSales --&gt; DisplaySales[Display Sales Metrics]
+
+    style Start fill:#e1f5e1
+    style Forbidden1 fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style Forbidden4 fill:#f8d7da
+    style Download fill:#d4edda</code></pre>
+<hr />
+<h2 id="8-permission-verification-flow">8. Permission Verification Flow<a class="headerlink" href="#8-permission-verification-flow" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([Admin API Request]) --&gt; ExtractJWT[Extract JWT from&lt;br/&gt;Authorization: Bearer token]
+    ExtractJWT --&gt; VerifySignature{Valid JWT&lt;br/&gt;Signature?}
+    VerifySignature --&gt;|No| Unauthorized[401 Unauthorized]
+
+    VerifySignature --&gt;|Yes| DecodeToken[Decode JWT Token]
+    DecodeToken --&gt; CheckRole{Role =&lt;br/&gt;ADMIN?}
+    CheckRole --&gt;|No| Unauthorized2[401 Unauthorized]
+
+    CheckRole --&gt;|Yes| GetPerms[Extract:&lt;br/&gt;admin.permissions array]
+    GetPerms --&gt; CheckActive{Admin&lt;br/&gt;isActive?}
+    CheckActive --&gt;|No| Forbidden1[403 Forbidden:&lt;br/&gt;Admin Disabled]
+
+    CheckActive --&gt;|Yes| RequiredPerm[Get Required Permission&lt;br/&gt;from Route Config]
+    RequiredPerm --&gt; HasWildcard{Has '*'&lt;br/&gt;permission?}
+    HasWildcard --&gt;|Yes| Allow[✓ Allow Access]
+
+    HasWildcard --&gt;|No| ExactMatch{Exact&lt;br/&gt;Match?}
+    ExactMatch --&gt;|Yes| Allow
+
+    ExactMatch --&gt;|No| CategoryWildcard{Has category.*&lt;br/&gt;wildcard?}
+    CategoryWildcard --&gt;|Yes| Allow
+
+    CategoryWildcard --&gt;|No| Forbidden2[403 Forbidden:&lt;br/&gt;Insufficient Permissions]
+
+    Allow --&gt; ExecuteDB[Execute Database Operation]
+    ExecuteDB --&gt; AuditLog[Log Action:&lt;br/&gt;admin.email&lt;br/&gt;timestamp&lt;br/&gt;action&lt;br/&gt;resource]
+    AuditLog --&gt; Success[200 Success Response]
+    Success --&gt; End([Complete])
+
+    Unauthorized --&gt; End
+    Unauthorized2 --&gt; End
+    Forbidden1 --&gt; End
+    Forbidden2 --&gt; End
+
+    style Start fill:#e1f5e1
+    style End fill:#e1f5e1
+    style Allow fill:#d4edda
+    style Success fill:#d4edda
+    style Unauthorized fill:#f8d7da
+    style Unauthorized2 fill:#f8d7da
+    style Forbidden1 fill:#f8d7da
+    style Forbidden2 fill:#f8d7da</code></pre>
+<hr />
+<h2 id="9-order-placement-transaction">9. Order Placement Transaction<a class="headerlink" href="#9-order-placement-transaction" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([Place Order Request]) --&gt; ValidateCart{Cart&lt;br/&gt;Valid?}
+    ValidateCart --&gt;|No| Error1[400 Bad Request]
+
+    ValidateCart --&gt;|Yes| ValidateAddr{Address&lt;br/&gt;Valid?}
+    ValidateAddr --&gt;|No| Error2[400 Bad Request]
+
+    ValidateAddr --&gt;|Yes| StartTxn[BEGIN TRANSACTION]
+    StartTxn --&gt; GenOrderNum[Generate orderNumber&lt;br/&gt;ORD-timestamp-random]
+    GenOrderNum --&gt; CalcTotals[Calculate:&lt;br/&gt;subtotal, tax 18%&lt;br/&gt;shipping, total]
+
+    CalcTotals --&gt; CreateOrder[(INSERT Order:&lt;br/&gt;customerId&lt;br/&gt;orderNumber&lt;br/&gt;status=PENDING&lt;br/&gt;paymentStatus&lt;br/&gt;totals&lt;br/&gt;addresses)]
+
+    CreateOrder --&gt; CheckStock{All Items&lt;br/&gt;In Stock?}
+    CheckStock --&gt;|No| Rollback1[ROLLBACK]
+    Rollback1 --&gt; Error3[400 Out of Stock]
+
+    CheckStock --&gt;|Yes| CreateItems[Loop Through Cart Items]
+    CreateItems --&gt; InsertItem[(INSERT OrderItem:&lt;br/&gt;orderId&lt;br/&gt;productId&lt;br/&gt;name, price&lt;br/&gt;quantity, size, color)]
+    InsertItem --&gt; UpdateStock[(UPDATE Product:&lt;br/&gt;stock = stock - quantity)]
+    UpdateStock --&gt; MoreItems{More&lt;br/&gt;Items?}
+    MoreItems --&gt;|Yes| CreateItems
+
+    MoreItems --&gt;|No| UpdateCustomer[(UPDATE Customer:&lt;br/&gt;totalSpent += total&lt;br/&gt;orderCount += 1&lt;br/&gt;loyaltyPoints += points)]
+
+    UpdateCustomer --&gt; ClearCart[(DELETE CartItems&lt;br/&gt;WHERE customerId)]
+    ClearCart --&gt; ValidateTxn{Transaction&lt;br/&gt;Success?}
+    ValidateTxn --&gt;|No| Rollback2[ROLLBACK]
+    Rollback2 --&gt; Error4[500 Database Error]
+
+    ValidateTxn --&gt;|Yes| Commit[COMMIT TRANSACTION]
+    Commit --&gt; SendEmail[Send Order Confirmation&lt;br/&gt;Email to Customer]
+    SendEmail --&gt; NotifyAdmin[Notify Warehouse Team]
+    NotifyAdmin --&gt; Success[200 Success:&lt;br/&gt;Return order details]
+    Success --&gt; End([Order Placed])
+
+    style Start fill:#e1f5e1
+    style End fill:#d4edda
+    style StartTxn fill:#fff3cd
+    style Commit fill:#d4edda
+    style Error1 fill:#f8d7da
+    style Error2 fill:#f8d7da
+    style Error3 fill:#f8d7da
+    style Error4 fill:#f8d7da
+    style Rollback1 fill:#f8d7da
+    style Rollback2 fill:#f8d7da</code></pre>
+<hr />
+<h2 id="10-refund-process-transaction">10. Refund Process Transaction<a class="headerlink" href="#10-refund-process-transaction" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TD
+    Start([Refund Request]) --&gt; ValidateReturn{Return&lt;br/&gt;Approved?}
+    ValidateReturn --&gt;|No| Error1[400 Return Not Approved]
+
+    ValidateReturn --&gt;|Yes| CheckPerm{Has&lt;br/&gt;refunds.process?}
+    CheckPerm --&gt;|No| Forbidden[403 Forbidden]
+
+    CheckPerm --&gt;|Yes| StartTxn[BEGIN TRANSACTION]
+    StartTxn --&gt; ProcessGateway[Process Payment Gateway Refund]
+    ProcessGateway --&gt; GatewaySuccess{Gateway&lt;br/&gt;Success?}
+    GatewaySuccess --&gt;|No| Rollback1[ROLLBACK]
+    Rollback1 --&gt; Error2[500 Payment Gateway Error]
+
+    GatewaySuccess --&gt;|Yes| UpdateReturn[(UPDATE Return:&lt;br/&gt;status=REFUNDED&lt;br/&gt;refundedAt=now)]
+    UpdateReturn --&gt; UpdateOrder[(UPDATE Order:&lt;br/&gt;paymentStatus=REFUNDED)]
+    UpdateOrder --&gt; GetItems[Get Return Items&lt;br/&gt;from JSON]
+
+    GetItems --&gt; RestoreLoop[Loop Through Items]
+    RestoreLoop --&gt; RestoreStock[(UPDATE Product:&lt;br/&gt;stock += quantity&lt;br/&gt;WHERE productId)]
+    RestoreStock --&gt; MoreItems{More&lt;br/&gt;Items?}
+    MoreItems --&gt;|Yes| RestoreLoop
+
+    MoreItems --&gt;|No| ValidateTxn{Transaction&lt;br/&gt;Valid?}
+    ValidateTxn --&gt;|No| Rollback2[ROLLBACK]
+    Rollback2 --&gt; Error3[500 Database Error]
+
+    ValidateTxn --&gt;|Yes| Commit[COMMIT TRANSACTION]
+    Commit --&gt; AuditLog[Log Action:&lt;br/&gt;admin.email&lt;br/&gt;refund amount&lt;br/&gt;timestamp]
+    AuditLog --&gt; SendEmail[Send Refund Confirmation&lt;br/&gt;Email to Customer]
+    SendEmail --&gt; Success[200 Success:&lt;br/&gt;Refund Processed]
+    Success --&gt; End([Refund Complete])
+
+    style Start fill:#e1f5e1
+    style End fill:#d4edda
+    style StartTxn fill:#fff3cd
+    style Commit fill:#d4edda
+    style Error1 fill:#f8d7da
+    style Error2 fill:#f8d7da
+    style Error3 fill:#f8d7da
+    style Forbidden fill:#f8d7da
+    style Rollback1 fill:#f8d7da
+    style Rollback2 fill:#f8d7da</code></pre>
+<hr />
+<h2 id="11-database-relationships-diagram">11. Database Relationships Diagram<a class="headerlink" href="#11-database-relationships-diagram" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>erDiagram
+    USER ||--o| CUSTOMER : "has"
+    USER ||--o| ADMIN : "has"
+
+    CUSTOMER ||--o{ ORDER : "places"
+    CUSTOMER ||--o{ CART_ITEM : "has"
+    CUSTOMER ||--o{ WISHLIST : "has"
+    CUSTOMER ||--o{ REVIEW : "writes"
+    CUSTOMER ||--o{ ADDRESS : "has"
+    CUSTOMER ||--o| USER_PREFERENCE : "has"
+
+    ORDER ||--o{ ORDER_ITEM : "contains"
+    ORDER ||--o{ RETURN : "has"
+
+    PRODUCT ||--o{ ORDER_ITEM : "in"
+    PRODUCT ||--o{ CART_ITEM : "in"
+    PRODUCT ||--o{ WISHLIST : "in"
+    PRODUCT ||--o{ REVIEW : "has"
+
+    USER {
+        string id PK
+        string email UK
+        string password
+        enum role
+        boolean isActive
+    }
+
+    CUSTOMER {
+        string id PK
+        string userId FK
+        string name
+        string phone
+        boolean isGuest
+        int loyaltyPoints
+        float totalSpent
+        int orderCount
+    }
+
+    ADMIN {
+        string id PK
+        string userId FK
+        string name
+        enum department
+        array permissions
+        boolean isActive
+    }
+
+    PRODUCT {
+        string id PK
+        string name
+        float price
+        int stock
+        array images
+        string category
+    }
+
+    ORDER {
+        string id PK
+        string orderNumber UK
+        string customerId FK
+        enum status
+        enum paymentStatus
+        float total
+        json shippingAddress
+    }
+
+    ORDER_ITEM {
+        string id PK
+        string orderId FK
+        string productId FK
+        int quantity
+        float price
+    }
+
+    CART_ITEM {
+        string id PK
+        string customerId FK
+        string productId FK
+        int quantity
+    }
+
+    WISHLIST {
+        string id PK
+        string customerId FK
+        string productId FK
+    }
+
+    REVIEW {
+        string id PK
+        string customerId FK
+        string productId FK
+        int rating
+        string comment
+    }
+
+    RETURN {
+        string id PK
+        string orderId FK
+        enum status
+        float refundAmount
+    }</code></pre>
+<hr />
+<h2 id="12-multi-region-database-architecture">12. Multi-Region Database Architecture<a class="headerlink" href="#12-multi-region-database-architecture" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TB
+    subgraph Client["Client Layer"]
+        Browser[Web Browser]
+        Mobile[Mobile App]
+    end
+
+    subgraph Middleware["Next.js Middleware"]
+        RegionDetect[Region Detection:&lt;br/&gt;1. Cookie&lt;br/&gt;2. Geo-location&lt;br/&gt;3. Accept-Language&lt;br/&gt;4. Default india]
+    end
+
+    Browser --&gt; RegionDetect
+    Mobile --&gt; RegionDetect
+
+    subgraph AppLayer["Application Layer"]
+        APIRoutes[API Routes]
+        PageComponents[Page Components]
+        RegionProvider[RegionProvider Context]
+
+        PageComponents --&gt; RegionProvider
+    end
+
+    RegionDetect --&gt; APIRoutes
+    RegionDetect --&gt; PageComponents
+
+    subgraph DBManager["Database Manager lib/prisma.ts"]
+        GetClient[getPrismaClient region]
+        IndiaClient[prismaIndia]
+        USClient[prismaUS]
+        EUClient[prismaEU]
+
+        GetClient --&gt; IndiaClient
+        GetClient --&gt; USClient
+        GetClient --&gt; EUClient
+    end
+
+    APIRoutes --&gt; GetClient
+
+    subgraph IndiaDC["India Database Neon US-East"]
+        IndiaDB[(vasudha_india&lt;br/&gt;&lt;br/&gt;Products with ₹ prices&lt;br/&gt;Customers in India&lt;br/&gt;Orders in INR&lt;br/&gt;GST tax records)]
+    end
+
+    subgraph USDC["US Database Neon US-West"]
+        USDB[(vasudha_us&lt;br/&gt;&lt;br/&gt;Products with $ prices&lt;br/&gt;Customers in US&lt;br/&gt;Orders in USD&lt;br/&gt;Sales Tax records)]
+    end
+
+    subgraph EUDC["EU Database Neon Europe"]
+        EUDB[(vasudha_eu&lt;br/&gt;&lt;br/&gt;Products with € prices&lt;br/&gt;Customers in EU&lt;br/&gt;Orders in EUR&lt;br/&gt;VAT records)]
+    end
+
+    IndiaClient -.-&gt;|DATABASE_URL_INDIA| IndiaDB
+    USClient -.-&gt;|DATABASE_URL_US| USDB
+    EUClient -.-&gt;|DATABASE_URL_EU| EUDB
+
+    subgraph BusinessLogic["Business Logic Layer"]
+        TaxCalc[lib/tax.ts&lt;br/&gt;GST/Sales Tax/VAT]
+        ShippingCalc[lib/shipping.ts&lt;br/&gt;Region Warehouses]
+        CartLogic[lib/cart.ts&lt;br/&gt;Currency Formatting]
+        CheckoutLogic[lib/checkout.ts&lt;br/&gt;Complete Calculation]
+    end
+
+    RegionProvider --&gt; TaxCalc
+    RegionProvider --&gt; ShippingCalc
+    RegionProvider --&gt; CartLogic
+    RegionProvider --&gt; CheckoutLogic
+
+    subgraph RegionConfig["Region Configuration lib/regions.ts"]
+        IndiaConfig["India Config:&lt;br/&gt;INR ₹&lt;br/&gt;GST 12%/18%&lt;br/&gt;3 warehouses&lt;br/&gt;Razorpay"]
+        USConfig["US Config:&lt;br/&gt;USD $&lt;br/&gt;Sales Tax 0-10%&lt;br/&gt;3 warehouses&lt;br/&gt;Stripe"]
+        EUConfig["EU Config:&lt;br/&gt;EUR €&lt;br/&gt;VAT 17-27%&lt;br/&gt;3 warehouses&lt;br/&gt;Stripe"]
+    end
+
+    TaxCalc --&gt; IndiaConfig
+    TaxCalc --&gt; USConfig
+    TaxCalc --&gt; EUConfig
+
+    style IndiaDB fill:#d1ecf1
+    style USDB fill:#d1ecf1
+    style EUDB fill:#d1ecf1
+    style RegionDetect fill:#fff3cd
+    style GetClient fill:#fff3cd</code></pre>
+<hr />
+<h2 id="13-admin-multi-region-access-architecture">13. Admin Multi-Region Access Architecture<a class="headerlink" href="#13-admin-multi-region-access-architecture" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>flowchart TB
+    subgraph Admins["Admin Users"]
+        Global[Global Admin&lt;br/&gt;regionAccess: GLOBAL&lt;br/&gt;Sarah - Marketing&lt;br/&gt;Maria - Finance]
+        Regional[Regional Admin&lt;br/&gt;regionAccess: REGIONAL&lt;br/&gt;allowedRegions: india, us&lt;br/&gt;David - Regional Manager]
+        Single[Single Region Admin&lt;br/&gt;regionAccess: SINGLE&lt;br/&gt;primaryRegion: india&lt;br/&gt;Raj - Mumbai Warehouse]
+    end
+
+    Global --&gt; Login[Admin Login]
+    Regional --&gt; Login
+    Single --&gt; Login
+
+    Login --&gt; JWT[JWT Token with:&lt;br/&gt;admin.id&lt;br/&gt;permissions[]&lt;br/&gt;regionAccess&lt;br/&gt;allowedRegions[]&lt;br/&gt;primaryRegion]
+
+    JWT --&gt; Dashboard[Admin Dashboard]
+
+    Dashboard --&gt; RegionSwitch{Region Switcher}
+
+    RegionSwitch --&gt;|Select India| CheckIndia{Has India&lt;br/&gt;Access?}
+    RegionSwitch --&gt;|Select US| CheckUS{Has US&lt;br/&gt;Access?}
+    RegionSwitch --&gt;|Select EU| CheckEU{Has EU&lt;br/&gt;Access?}
+
+    CheckIndia --&gt;|GLOBAL: Yes| IndiaAPI[India API Request]
+    CheckIndia --&gt;|REGIONAL: Check allowedRegions| IndiaAPI
+    CheckIndia --&gt;|SINGLE: Check primaryRegion| IndiaAPI
+    CheckIndia --&gt;|No Access| Forbidden1[403 Forbidden]
+
+    CheckUS --&gt;|GLOBAL: Yes| USAPI[US API Request]
+    CheckUS --&gt;|REGIONAL: Check allowedRegions| USAPI
+    CheckUS --&gt;|SINGLE: No| Forbidden2[403 Forbidden]
+
+    CheckEU --&gt;|GLOBAL: Yes| EUAPI[EU API Request]
+    CheckEU --&gt;|REGIONAL: No| Forbidden3[403 Forbidden]
+    CheckEU --&gt;|SINGLE: No| Forbidden4[403 Forbidden]
+
+    subgraph Verification["Access Verification lib/adminAuth.ts"]
+        VerifyToken[verifyAdminToken]
+        CheckRegionAccess[hasRegionAccess&lt;br/&gt;admin, region]
+        CheckPermission[verifyAdminPermission&lt;br/&gt;admin, permission]
+    end
+
+    IndiaAPI --&gt; VerifyToken
+    USAPI --&gt; VerifyToken
+    EUAPI --&gt; VerifyToken
+
+    VerifyToken --&gt; CheckRegionAccess
+    CheckRegionAccess --&gt; CheckPermission
+
+    CheckPermission --&gt; GetDB[getPrismaClient region]
+
+    GetDB --&gt; RegionDBs{Route to&lt;br/&gt;Region DB}
+
+    RegionDBs --&gt;|india| IndiaDB[(India Database)]
+    RegionDBs --&gt;|us| USDB[(US Database)]
+    RegionDBs --&gt;|eu| EUDB[(EU Database)]
+
+    IndiaDB --&gt; AuditLog[Audit Log:&lt;br/&gt;admin.email&lt;br/&gt;region&lt;br/&gt;action&lt;br/&gt;timestamp]
+    USDB --&gt; AuditLog
+    EUDB --&gt; AuditLog
+
+    AuditLog --&gt; Success[200 Success]
+
+    style Global fill:#d4edda
+    style Regional fill:#fff3cd
+    style Single fill:#f8d7da
+    style Forbidden1 fill:#f8d7da
+    style Forbidden2 fill:#f8d7da
+    style Forbidden3 fill:#f8d7da
+    style Forbidden4 fill:#f8d7da
+    style Success fill:#d4edda</code></pre>
+<hr />
+<h2 id="how-to-view-these-flowcharts">How to View These Flowcharts<a class="headerlink" href="#how-to-view-these-flowcharts" title="Permanent link">&para;</a></h2>
+<h3 id="in-vs-code">In VS Code:<a class="headerlink" href="#in-vs-code" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Install the <strong>Markdown Preview Mermaid Support</strong> extension</li>
+<li>Open this file</li>
+<li>Press <code>Cmd+Shift+V</code> (Mac) or <code>Ctrl+Shift+V</code> (Windows) for preview</li>
+</ol>
+<h3 id="on-github">On GitHub:<a class="headerlink" href="#on-github" title="Permanent link">&para;</a></h3>
+<ul>
+<li>GitHub natively renders Mermaid diagrams - just view this file in your repository</li>
+</ul>
+<h3 id="export-as-images">Export as Images:<a class="headerlink" href="#export-as-images" title="Permanent link">&para;</a></h3>
+<p>Use https://mermaid.live to:
+1. Copy any diagram code
+2. Paste into the editor
+3. Export as PNG/SVG</p>
+<hr />
+<h2 id="legend">Legend<a class="headerlink" href="#legend" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🟢 Green</td>
+<td>Start/End points, Success states</td>
+</tr>
+<tr>
+<td>🟡 Yellow</td>
+<td>Transactions, Important operations</td>
+</tr>
+<tr>
+<td>🔵 Blue</td>
+<td>Database operations</td>
+</tr>
+<tr>
+<td>🔴 Red</td>
+<td>Errors, Forbidden actions</td>
+</tr>
+<tr>
+<td>⚪ White</td>
+<td>Standard processes</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="multi-region-architecture-summary">Multi-Region Architecture Summary<a class="headerlink" href="#multi-region-architecture-summary" title="Permanent link">&para;</a></h2>
+<p>The flowcharts above demonstrate:</p>
+<ol>
+<li><strong>Region Detection</strong> (Flow 1): How the system automatically detects user region from cookie, geo-location, or language</li>
+<li><strong>Admin Access Control</strong> (Flow 2): How admins with different access levels (GLOBAL/REGIONAL/SINGLE) access different regions</li>
+<li><strong>Checkout Process</strong> (Flow 3): How checkout calculations adapt to region (currency, tax system, shipping rates)</li>
+<li><strong>Region Switching</strong> (Flow 4): What happens when users manually switch regions</li>
+<li><strong>Database Architecture</strong> (Diagram 12): How the system routes queries to region-specific databases</li>
+<li><strong>Admin Architecture</strong> (Diagram 13): How admin region access is verified and enforced</li>
+</ol>
+<h3 id="key-multi-region-features">Key Multi-Region Features:<a class="headerlink" href="#key-multi-region-features" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Automatic Region Detection</strong>: Based on location, language, or user preference</li>
+<li><strong>Separate Databases</strong>: Each region has its own PostgreSQL database with native pricing</li>
+<li><strong>Region-Specific Business Logic</strong>: GST for India, Sales Tax for US, VAT for EU</li>
+<li><strong>Granular Admin Access</strong>: Three levels of region access control</li>
+<li><strong>No Currency Conversion</strong>: Prices set manually per region for market appropriateness</li>
+<li><strong>Warehouse-Based Shipping</strong>: Distance calculated from nearest regional warehouse</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Vasudhā Fashion Store
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/Jaicodesn/store" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+    
+  </body>
+</html>

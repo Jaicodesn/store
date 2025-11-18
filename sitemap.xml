@@ -1,15 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
+         <loc>https://jaicodesn.github.io/store/ADMIN_ACCESS_QUICK_REF/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/ADMIN_MULTI_REGION/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/ADMIN_PERMISSIONS/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/API_VALIDATION_REPORT/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/CHECKOUT_TAX_FLOW/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/DATABASE_FLOW/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/END_TO_END_FLOW/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/FLOWCHARTS/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/MISSING_API_ROUTES/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/MULTI_REGION_ARCHITECTURE/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/MULTI_REGION_IMPLEMENTATION/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/MULTI_REGION_SETUP/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
          <loc>https://jaicodesn.github.io/store/QUICKSTART/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/RBAC_AUDIT_SUMMARY/</loc>
+         <lastmod>2025-11-18</lastmod>
     </url>
     <url>
          <loc>https://jaicodesn.github.io/store/REQUIREMENTS/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/RETURN_LABEL_SYSTEM/</loc>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/SHIPPING_SYSTEM/</loc>
+         <lastmod>2025-11-18</lastmod>
     </url>
     <url>
          <loc>https://jaicodesn.github.io/store/START_HERE/</loc>
-         <lastmod>2025-11-17</lastmod>
+         <lastmod>2025-11-18</lastmod>
+    </url>
+    <url>
+         <loc>https://jaicodesn.github.io/store/THEME_CUSTOMIZATION/</loc>
+         <lastmod>2025-11-18</lastmod>
     </url>
 </urlset>
