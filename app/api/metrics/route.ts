@@ -4,26 +4,26 @@ import { register, collectDefaultMetrics, Counter, Histogram } from 'prom-client
 // Initialize metrics
 collectDefaultMetrics({ prefix: 'ecommerce_' })
 
-// Custom metrics
-export const httpRequestDuration = new Histogram({
+// Custom metrics - not exported from route files
+const httpRequestDuration = new Histogram({
   name: 'http_request_duration_seconds',
   help: 'Duration of HTTP requests in seconds',
   labelNames: ['method', 'route', 'status_code'],
 })
 
-export const httpRequestTotal = new Counter({
+const httpRequestTotal = new Counter({
   name: 'http_requests_total',
   help: 'Total number of HTTP requests',
   labelNames: ['method', 'route', 'status_code'],
 })
 
-export const orderTotal = new Counter({
+const orderTotal = new Counter({
   name: 'orders_total',
   help: 'Total number of orders',
   labelNames: ['status'],
 })
 
-export const paymentTotal = new Counter({
+const paymentTotal = new Counter({
   name: 'payments_total',
   help: 'Total number of payments',
   labelNames: ['status', 'currency'],

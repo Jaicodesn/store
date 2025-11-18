@@ -10,7 +10,7 @@ export default function CottonSareesPage() {
         {/* Back Link */}
         <Link 
           href="/shop/women" 
-          className="inline-flex items-center text-rose-600 hover:text-rose-700 mb-6 font-medium"
+          className="inline-flex items-center text-earth-teal hover:text-earth-slate mb-6 font-medium"
         >
           <ArrowLeft className="w-4 h-4 mr-2" />
           Back to Women's Collection
@@ -46,7 +46,7 @@ export default function CottonSareesPage() {
                   Cotton Saree {i + 1}
                 </h3>
                 <div className="flex items-center gap-2">
-                  <p className="text-rose-600 font-bold text-lg">₹{price.toLocaleString()}</p>
+                  <p className="text-earth-teal font-bold text-lg">₹{price.toLocaleString()}</p>
                   <p className="text-sm text-gray-400 line-through">₹{originalPrice.toLocaleString()}</p>
                 </div>
               </Link>

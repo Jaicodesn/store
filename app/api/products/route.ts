@@ -1,10 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { PrismaClient } from '@prisma/client'
-
-const prisma = new PrismaClient()
+import { getPrismaClient } from '@/lib/prisma'
+import { getRegionFromApiRequest } from '@/lib/regionContext'
 
 export async function GET(req: NextRequest) {
   try {
+    // Get region from request (set by middleware)
+    const region = getRegionFromApiRequest(req)
+    const prisma = getPrismaClient(region)
+    
     const { searchParams } = new URL(req.url)
     const category = searchParams.get('category')
     const search = searchParams.get('search')
@@ -62,6 +65,9 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   try {
+    const region = getRegionFromApiRequest(req)
+    const prisma = getPrismaClient(region)
+    
     const data = await req.json()
 
     const product = await prisma.product.create({
@@ -99,6 +105,9 @@ export async function POST(req: NextRequest) {
 
 export async function PATCH(req: NextRequest) {
   try {
+    const region = getRegionFromApiRequest(req)
+    const prisma = getPrismaClient(region)
+    
     const { id, ...data } = await req.json()
 
     const product = await prisma.product.update({
@@ -118,6 +127,9 @@ export async function PATCH(req: NextRequest) {
 
 export async function DELETE(req: NextRequest) {
   try {
+    const region = getRegionFromApiRequest(req)
+    const prisma = getPrismaClient(region)
+    
     const { searchParams } = new URL(req.url)
     const id = searchParams.get('id')
 

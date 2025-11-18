@@ -18,7 +18,7 @@ export default function RefundsPage() {
             <p className="mb-4">
               You have <strong>30 days</strong> from the date of delivery to return most items.
             </p>
-            <div className="bg-rose-50 p-4 rounded">
+            <div className="bg-earth-water/30 p-4 rounded">
               <p className="text-sm">
                 <strong>Note:</strong> Custom-made and personalized items cannot be returned unless defective.
               </p>
@@ -47,8 +47,8 @@ export default function RefundsPage() {
             <h2 className="text-2xl font-serif mb-4">Questions?</h2>
             <p>
               Contact our support team at{' '}
-              <a href="mailto:returns@trendpad.com" className="text-rose-500 hover:text-rose-600">
-                returns@trendpad.com
+              <a href="mailto:returns@shopvasudha.com" className="text-earth-teal hover:text-earth-teal">
+                returns@shopvasudha.com
               </a>
             </p>
           </section>

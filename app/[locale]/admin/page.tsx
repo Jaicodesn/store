@@ -247,7 +247,7 @@ export default function AdminDashboard() {
               <h2 className="text-2xl font-bold">Product Management</h2>
               <button 
                 onClick={() => setShowProductForm(true)}
-                className="bg-rose-600 text-white px-6 py-3 rounded-lg hover:bg-rose-700 flex items-center space-x-2"
+                className="bg-earth-teal text-white px-6 py-3 rounded-lg hover:bg-rose-700 flex items-center space-x-2"
               >
                 <Plus size={20} />
                 <span>Add New Product</span>
@@ -310,7 +310,7 @@ export default function AdminDashboard() {
                         value={productForm.name}
                         onChange={handleInputChange}
                         placeholder="e.g., Silk Saree with Golden Border"
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         required
                       />
                     </div>
@@ -324,7 +324,7 @@ export default function AdminDashboard() {
                         value={productForm.sku}
                         onChange={handleInputChange}
                         placeholder="e.g., SLK-SR-001"
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         required
                       />
                     </div>
@@ -336,7 +336,7 @@ export default function AdminDashboard() {
                         name="category"
                         value={productForm.category}
                         onChange={handleInputChange}
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         required
                       >
                         <option value="">Select Category</option>
@@ -396,7 +396,7 @@ export default function AdminDashboard() {
                         value={productForm.price}
                         onChange={handleInputChange}
                         placeholder="5999"
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         required
                       />
                     </div>
@@ -410,7 +410,7 @@ export default function AdminDashboard() {
                         value={productForm.comparePrice}
                         onChange={handleInputChange}
                         placeholder="8999"
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                       />
                       <p className="text-xs text-gray-500 mt-1">Original price to show discount</p>
                     </div>
@@ -424,7 +424,7 @@ export default function AdminDashboard() {
                         value={productForm.stock}
                         onChange={handleInputChange}
                         placeholder="100"
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         required
                       />
                     </div>
@@ -439,7 +439,7 @@ export default function AdminDashboard() {
                       onChange={handleInputChange}
                       rows={4}
                       placeholder="Describe the product, its features, materials, and what makes it special..."
-                      className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                      className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                       required
                     ></textarea>
                   </div>
@@ -454,7 +454,7 @@ export default function AdminDashboard() {
                             type="checkbox" 
                             checked={productForm.sizes.includes(size)}
                             onChange={() => handleSizeToggle(size)}
-                            className="mr-2 w-4 h-4 text-rose-600 border-gray-300 rounded focus:ring-rose-500" 
+                            className="mr-2 w-4 h-4 text-earth-teal border-gray-300 rounded focus:ring-earth-teal" 
                           />
                           <span className="text-sm font-medium text-gray-700">{size}</span>
                         </label>
@@ -471,7 +471,7 @@ export default function AdminDashboard() {
                       value={productForm.colors}
                       onChange={handleInputChange}
                       placeholder="e.g., Red, Blue, Green"
-                      className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                      className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                     />
                   </div>
 
@@ -485,7 +485,7 @@ export default function AdminDashboard() {
                         value={productForm.material}
                         onChange={handleInputChange}
                         placeholder="e.g., Pure Silk"
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                       />
                     </div>
 
@@ -496,8 +496,8 @@ export default function AdminDashboard() {
                         name="brand"
                         value={productForm.brand}
                         onChange={handleInputChange}
-                        placeholder="e.g., TrendPad Exclusive"
-                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                        placeholder="e.g., Vasudha Collection"
+                        className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                       />
                     </div>
                   </div>
@@ -517,7 +517,7 @@ export default function AdminDashboard() {
                           onChange={handleInputChange}
                           step="0.1"
                           placeholder="e.g., 5.5"
-                          className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                          className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         />
                       </div>
                       <div>
@@ -529,7 +529,7 @@ export default function AdminDashboard() {
                           onChange={handleInputChange}
                           step="0.01"
                           placeholder="e.g., 1.2"
-                          className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                          className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         />
                       </div>
                       <div>
@@ -540,7 +540,7 @@ export default function AdminDashboard() {
                           value={productForm.weight}
                           onChange={handleInputChange}
                           placeholder="e.g., 600"
-                          className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-rose-500 focus:border-transparent"
+                          className="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-earth-teal focus:border-transparent"
                         />
                       </div>
                     </div>
@@ -560,7 +560,7 @@ export default function AdminDashboard() {
                     </button>
                     <button
                       type="submit"
-                      className="px-6 py-2 bg-rose-600 text-white rounded-lg hover:bg-rose-700"
+                      className="px-6 py-2 bg-earth-teal text-white rounded-lg hover:bg-rose-700"
                     >
                       Add Product
                     </button>
@@ -606,7 +606,7 @@ export default function AdminDashboard() {
                         </span>
                       </td>
                       <td className="py-3 px-4">
-                        <button className="text-rose-600 hover:text-rose-700 text-sm font-medium mr-3">Edit</button>
+                        <button className="text-earth-teal hover:text-earth-slate text-sm font-medium mr-3">Edit</button>
                         <button className="text-red-600 hover:text-red-700 text-sm font-medium">Delete</button>
                       </td>
                     </tr>

@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { ShoppingCart, User, Search, Menu, X, Heart } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -17,14 +17,39 @@ export default function Header() {
   const [searchOpen, setSearchOpen] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
   const [categoryOpen, setCategoryOpen] = useState(false)
+  const [cartCount, setCartCount] = useState(0)
+
+  useEffect(() => {
+    // Load cart count on mount
+    updateCartCount()
+
+    // Listen for cart updates
+    const handleCartUpdate = () => {
+      updateCartCount()
+    }
+
+    window.addEventListener('cartUpdated', handleCartUpdate)
+    return () => window.removeEventListener('cartUpdated', handleCartUpdate)
+  }, [])
+
+  const updateCartCount = () => {
+    try {
+      const cart = localStorage.getItem('vasudha_cart')
+      if (cart) {
+        const cartItems = JSON.parse(cart)
+        const count = cartItems.reduce((total: number, item: any) => total + (item.quantity || 0), 0)
+        setCartCount(count)
+      } else {
+        setCartCount(0)
+      }
+    } catch (error) {
+      console.error('Error updating cart count:', error)
+      setCartCount(0)
+    }
+  }
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
-      {/* Top Banner */}
-      <div className="bg-rose-50 text-rose-900 text-center py-2 text-sm">
-        Free Shipping (above $500) Globally & All Orders within India
-      </div>
-      
       {/* Main Header */}
       <div className="bg-white">
         <div className="container mx-auto px-4 py-4">
@@ -33,8 +58,8 @@ export default function Header() {
             <div className="flex-1 md:flex-initial">
               <Link href="/" className="flex items-center justify-center md:justify-start hover:opacity-80 transition-opacity">
                 <div className="text-2xl md:text-3xl font-serif tracking-wider">
-                  <span className="text-gray-900">Trend</span>
-                  <span className="text-rose-500">Pad</span>
+                  <span className="text-gray-900">Vasudh</span>
+                  <span className="text-earth-teal">ā</span>
                 </div>
               </Link>
             </div>
@@ -44,27 +69,29 @@ export default function Header() {
               {/* Search */}
               <button
                 onClick={() => setSearchOpen(!searchOpen)}
-                className="text-gray-700 hover:text-rose-500 transition-colors"
+                className="text-gray-700 hover:text-earth-teal transition-colors"
               >
                 <Search size={20} />
               </button>
               
               {/* Wishlist */}
-              <Link href="/wishlist" className="hidden md:block text-gray-700 hover:text-rose-500 transition-colors">
+              <Link href="/wishlist" className="hidden md:block text-gray-700 hover:text-earth-teal transition-colors">
                 <Heart size={20} />
               </Link>
               
               {/* Account */}
-              <Link href="/account" className="hidden md:block text-gray-700 hover:text-rose-500 transition-colors">
+              <Link href="/account" className="hidden md:block text-gray-700 hover:text-earth-teal transition-colors">
                 <User size={20} />
               </Link>
               
               {/* Cart */}
-              <Link href="/cart" className="text-gray-700 hover:text-rose-500 transition-colors relative">
+              <Link href="/cart" className="text-gray-700 hover:text-earth-teal transition-colors relative">
                 <ShoppingCart size={20} />
-                <span className="absolute -top-2 -right-2 bg-rose-500 text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">
-                  0
-                </span>
+                {cartCount > 0 && (
+                  <span className="absolute -top-2 -right-2 bg-earth-water/300 text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">
+                    {cartCount}
+                  </span>
+                )}
               </Link>
               
               {/* Mobile Menu */}
@@ -125,7 +152,7 @@ export default function Header() {
                     <div key={category.name}>
                       <Link
                         href={category.href}
-                        className="block text-gray-900 hover:text-rose-500 font-medium py-2 uppercase tracking-wide"
+                        className="block text-gray-900 hover:text-earth-teal font-medium py-2 uppercase tracking-wide"
                         onClick={() => setCategoryOpen(false)}
                       >
                         {category.name}
@@ -136,7 +163,7 @@ export default function Header() {
                             <Link
                               key={sub}
                               href={`${category.href}/${sub.toLowerCase().replace(/\s+/g, '-')}`}
-                              className="block text-sm text-gray-600 hover:text-rose-500 py-1"
+                              className="block text-sm text-gray-600 hover:text-earth-teal py-1"
                               onClick={() => setCategoryOpen(false)}
                             >
                               {sub}
@@ -176,7 +203,7 @@ export default function Header() {
                     <div key={category.name}>
                       <Link
                         href={category.href}
-                        className="block text-gray-900 hover:text-rose-500 font-medium py-2 uppercase tracking-wide"
+                        className="block text-gray-900 hover:text-earth-teal font-medium py-2 uppercase tracking-wide"
                         onClick={() => setMobileMenuOpen(false)}
                       >
                         {category.name}
@@ -187,7 +214,7 @@ export default function Header() {
                             <Link
                               key={sub}
                               href={`${category.href}/${sub.toLowerCase().replace(/\s+/g, '-')}`}
-                              className="block text-sm text-gray-600 hover:text-rose-500 py-1"
+                              className="block text-sm text-gray-600 hover:text-earth-teal py-1"
                               onClick={() => setMobileMenuOpen(false)}
                             >
                               {sub}

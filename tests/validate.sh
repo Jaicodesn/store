@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# TrendPad E-commerce Site - Validation Script
+# Vasudhā E-commerce Site - Validation Script
 # Tests all routes and features
 
-echo "🧪 TrendPad - Feature Validation Test"
+echo "🧪 Vasudhā - Feature Validation Test"
 echo "======================================"
 echo ""
 

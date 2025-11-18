@@ -70,8 +70,8 @@ export default function PrivacyPage() {
             <h2 className="text-2xl font-serif mb-4">7. Contact Us</h2>
             <p>
               For privacy-related questions, contact us at{' '}
-              <a href="mailto:privacy@trendpad.com" className="text-rose-500 hover:text-rose-600">
-                privacy@trendpad.com
+              <a href="mailto:privacy@shopvasudha.com" className="text-earth-teal hover:text-earth-teal">
+                privacy@shopvasudha.com
               </a>
             </p>
           </section>

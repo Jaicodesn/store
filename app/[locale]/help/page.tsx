@@ -36,20 +36,20 @@ export default function HelpPage() {
                 <div className="border-b border-gray-200 pb-4">
                   <h3 className="font-semibold mb-2">How can I contact customer service?</h3>
                   <p className="text-gray-600">
-                    You can reach us via WhatsApp or Instagram (links in footer), or email us at support@trendpad.com
+                    You can reach us via WhatsApp or Instagram (links in footer), or email us at support@shopvasudha.com
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-rose-50 p-6 rounded-lg">
+            <div className="bg-earth-water/30 p-6 rounded-lg">
               <h3 className="font-semibold mb-2">Still need help?</h3>
               <p className="text-gray-600 mb-4">
                 Our customer service team is here to help you.
               </p>
               <a
-                href="mailto:support@trendpad.com"
-                className="inline-block bg-rose-500 hover:bg-rose-600 text-white px-6 py-2 rounded text-sm transition-colors"
+                href="mailto:support@shopvasudha.com"
+                className="inline-block bg-earth-water/300 hover:bg-earth-teal text-white px-6 py-2 rounded text-sm transition-colors"
               >
                 Contact Support
               </a>

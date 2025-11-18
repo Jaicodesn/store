@@ -7,7 +7,7 @@ export default function WomenBottomsPage() {
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-4 py-12">
-        <Link href="/shop/women" className="inline-flex items-center gap-2 text-rose-500 hover:text-rose-600 mb-8">
+        <Link href="/shop/women" className="inline-flex items-center gap-2 text-earth-teal hover:text-earth-teal mb-8">
           <ArrowLeft size={20} />
           Back to Women's Collection
         </Link>
@@ -24,7 +24,7 @@ export default function WomenBottomsPage() {
               </div>
               <h3 className="text-base text-gray-900 mb-2 font-semibold">Stylish Bottom {i}</h3>
               <div className="flex items-center gap-2">
-                <p className="text-rose-600 font-bold text-lg">₹{(1500 + i * 200)}</p>
+                <p className="text-earth-teal font-bold text-lg">₹{(1500 + i * 200)}</p>
                 <p className="text-sm text-gray-400 line-through">₹{(2200 + i * 200)}</p>
               </div>
             </Link>

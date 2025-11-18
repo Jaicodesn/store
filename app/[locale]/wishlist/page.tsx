@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { Heart, X } from 'lucide-react'
+import toast from 'react-hot-toast'
 
 interface WishlistItem {
   id: string
@@ -31,6 +32,45 @@ export default function WishlistPage() {
 
   const removeItem = (id: string) => {
     setWishlistItems(items => items.filter(item => item.id !== id))
+    toast.success('Removed from wishlist')
+  }
+
+  const handleAddToCart = (item: WishlistItem) => {
+    // Get existing cart from localStorage
+    const existingCart = localStorage.getItem('vasudha_cart')
+    let cart = existingCart ? JSON.parse(existingCart) : []
+
+    // For wishlist items, we don't have size/color, so use default values
+    const cartItem = {
+      id: `${item.id}-default`,
+      productId: item.id,
+      name: item.name,
+      price: item.price,
+      comparePrice: undefined,
+      quantity: 1,
+      size: 'M', // Default size
+      color: 'Default',
+      image: item.image || '/placeholder-image.jpg',
+    }
+
+    // Check if item already exists in cart
+    const existingItemIndex = cart.findIndex((cartItem: any) => cartItem.id === `${item.id}-default`)
+
+    if (existingItemIndex > -1) {
+      // Update quantity if item exists
+      cart[existingItemIndex].quantity += 1
+      toast.success('Cart updated!')
+    } else {
+      // Add new item to cart
+      cart.push(cartItem)
+      toast.success('Added to cart!')
+    }
+
+    // Save cart to localStorage
+    localStorage.setItem('vasudha_cart', JSON.stringify(cart))
+    
+    // Dispatch event to update cart icon
+    window.dispatchEvent(new Event('cartUpdated'))
   }
 
   return (
@@ -44,7 +84,7 @@ export default function WishlistPage() {
             <p className="text-gray-600 mb-6">Your wishlist is empty</p>
             <Link
               href="/"
-              className="inline-block bg-rose-500 hover:bg-rose-600 text-white px-8 py-3 text-sm uppercase tracking-wider transition-colors"
+              className="inline-block bg-earth-water/300 hover:bg-earth-teal text-white px-8 py-3 text-sm uppercase tracking-wider transition-colors"
             >
               Continue Shopping
             </Link>
@@ -68,9 +108,15 @@ export default function WishlistPage() {
                       <div className="w-full h-full bg-gradient-to-br from-rose-100 to-pink-100"></div>
                     </div>
                     <h3 className="text-sm text-gray-900 mb-2 line-clamp-2">{item.name}</h3>
-                    <p className="text-rose-600 font-semibold mb-2">${item.price}</p>
+                    <p className="text-earth-teal font-semibold mb-2">₹{item.price.toLocaleString('en-IN')}</p>
                     {item.inStock ? (
-                      <button className="w-full border-2 border-gray-900 text-gray-900 py-2 text-xs uppercase tracking-wider hover:bg-gray-900 hover:text-white transition-colors">
+                      <button 
+                        onClick={(e) => {
+                          e.preventDefault()
+                          handleAddToCart(item)
+                        }}
+                        className="w-full border-2 border-gray-900 text-gray-900 py-2 text-xs uppercase tracking-wider hover:bg-gray-900 hover:text-white transition-colors"
+                      >
                         Add to Cart
                       </button>
                     ) : (

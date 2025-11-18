@@ -58,7 +58,44 @@ export default function ProductPage({ params }: ProductPageProps) {
       toast.error('Please select size and color')
       return
     }
-    toast.success('Added to cart!')
+
+    // Get existing cart from localStorage
+    const existingCart = localStorage.getItem('vasudha_cart')
+    let cart = existingCart ? JSON.parse(existingCart) : []
+
+    // Create cart item
+    const cartItem = {
+      id: `${mockProduct.id}-${selectedSize}-${selectedColor}`,
+      productId: mockProduct.id,
+      name: mockProduct.name,
+      price: mockProduct.price,
+      comparePrice: mockProduct.comparePrice,
+      quantity: quantity,
+      size: selectedSize,
+      color: selectedColor,
+      image: mockProduct.images[0],
+    }
+
+    // Check if item already exists in cart
+    const existingItemIndex = cart.findIndex(
+      (item: any) => item.id === cartItem.id
+    )
+
+    if (existingItemIndex > -1) {
+      // Update quantity if item exists
+      cart[existingItemIndex].quantity += quantity
+      toast.success('Cart updated!')
+    } else {
+      // Add new item to cart
+      cart.push(cartItem)
+      toast.success('Added to cart!')
+    }
+
+    // Save to localStorage
+    localStorage.setItem('vasudha_cart', JSON.stringify(cart))
+
+    // Dispatch custom event so cart icon can update
+    window.dispatchEvent(new Event('cartUpdated'))
   }
 
   const handleAddToWishlist = () => {

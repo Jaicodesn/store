@@ -1,6 +1,6 @@
-site_name: TrendPad Store Documentation
-site_description: Documentation for TrendPad e-commerce platform - ethnic and contemporary fashion store
-site_author: TrendPad Team
+site_name: Vasudhā Store Documentation
+site_description: Documentation for Vasudhā e-commerce platform - ethnic and contemporary fashion store
+site_author: Vasudhā Team
 site_url: https://jaicodesn.github.io/store
 
 repo_name: Jaicodesn/store
@@ -105,4 +105,4 @@ nav:
     - Quick Setup: QUICKSTART.md
     - Requirements: REQUIREMENTS.md
 
-copyright: Copyright &copy; 2025 TrendPad Fashion Store
+copyright: Copyright &copy; 2025 Vasudhā Fashion Store

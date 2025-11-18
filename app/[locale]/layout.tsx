@@ -5,12 +5,15 @@ import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import { Toaster } from 'react-hot-toast'
 import AIChat from '@/components/ai/AIChat'
+import { RegionProvider } from '@/components/RegionProvider'
+import { cookies } from 'next/headers'
+import { RegionCode } from '@/lib/regions'
 
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'TrendPad - Online Shopping for Electronics, Apparel, Computers, Books & more',
-  description: 'Free shipping on millions of items. Get the best of Shopping and Entertainment with Prime. Enjoy low prices and great deals on the largest selection of everyday essentials and other products.',
+  title: 'Vasudhā - Global Ethnic Fashion, Sarees, Lehengas & More',
+  description: 'Discover authentic ethnic fashion at Vasudhā. Shop traditional sarees, designer lehengas, kurtas, and contemporary Indo-Western wear worldwide. Free shipping on qualifying orders.',
 }
 
 export default function RootLayout({
@@ -18,16 +21,23 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  // Get region from cookie (set by middleware)
+  const cookieStore = cookies()
+  const regionCookie = cookieStore.get('vasudha_region')
+  const initialRegion = (regionCookie?.value as RegionCode) || 'india'
+  
   return (
     <html lang="en">
       <body className={inter.className}>
-        <Header />
-        <main className="min-h-screen">
-          {children}
-        </main>
-        <Footer />
-        <AIChat />
-        <Toaster position="top-right" />
+        <RegionProvider initialRegion={initialRegion}>
+          <Header />
+          <main className="min-h-screen">
+            {children}
+          </main>
+          <Footer />
+          <AIChat />
+          <Toaster position="top-right" />
+        </RegionProvider>
       </body>
     </html>
   )

@@ -69,7 +69,7 @@ function mapCountryToLocale(countryCode: string): Locale {
 
 export function getShippingZone(countryCode: string) {
   for (const [zone, config] of Object.entries(shippingZones)) {
-    if (config.countries.includes(countryCode)) {
+    if ((config.countries as readonly string[]).includes(countryCode)) {
       return { zone, ...config }
     }
   }

@@ -1,5 +1,5 @@
 /**
- * Test Coverage for TrendPad E-commerce Site
+ * Test Coverage for Vasudhā E-commerce Site
  * 
  * This file validates all major features and routes
  */

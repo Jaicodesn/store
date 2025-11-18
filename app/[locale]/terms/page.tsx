@@ -10,7 +10,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-2xl font-serif mb-4">1. Agreement to Terms</h2>
             <p>
-              By accessing and using TrendPad, you agree to be bound by these Terms of Service 
+              By accessing and using Vasudhā, you agree to be bound by these Terms of Service 
               and all applicable laws and regulations.
             </p>
           </section>
@@ -18,7 +18,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-2xl font-serif mb-4">2. Use License</h2>
             <p>
-              Permission is granted to temporarily use the materials on TrendPad for personal, 
+              Permission is granted to temporarily use the materials on Vasudhā for personal, 
               non-commercial transitory viewing only.
             </p>
           </section>
@@ -53,8 +53,8 @@ export default function TermsPage() {
             <h2 className="text-2xl font-serif mb-4">6. Contact</h2>
             <p>
               Questions about Terms of Service? Contact us at{' '}
-              <a href="mailto:legal@trendpad.com" className="text-rose-500 hover:text-rose-600">
-                legal@trendpad.com
+              <a href="mailto:legal@shopvasudha.com" className="text-earth-teal hover:text-earth-teal">
+                legal@shopvasudha.com
               </a>
             </p>
           </section>

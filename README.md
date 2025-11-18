@@ -1,13 +1,25 @@
-# TrendPad - Elegant Fashion E-Commerce
+# Vasudhā - Global Ethnic Fashion E-Commerce
 
-A modern, elegant e-commerce platform for trending ethnic and western fashion, built with Next.js 14, TypeScript, and AI-powered features.
+A modern, elegant e-commerce platform for ethnic and western fashion with **multi-region support**. Built with Next.js 14, TypeScript, and AI-powered features.
+
+## 🌍 Multi-Region Architecture
+
+Vasudhā operates globally with region-specific databases, native pricing, and localized tax/shipping:
+
+- **🇮🇳 India**: INR (₹), GST tax, 3 warehouses (Mumbai, Delhi, Bangalore)
+- **🇺🇸 United States**: USD ($), Sales Tax, 3 warehouses (NY, LA, Chicago)
+- **🇪🇺 Europe**: EUR (€), VAT, 3 warehouses (London, Berlin, Paris)
+
+**No currency conversion!** Prices set natively per region for better customer experience.
 
 ## 📚 Documentation
 
 Quick links to get started:
 
 - 🚀 **[docs/START_HERE.md](docs/START_HERE.md)** - Quick overview and setup
-- ⚡ **[docs/QUICKSTART.md](docs/QUICKSTART.md)** - Detailed setup guide  
+- ⚡ **[docs/QUICKSTART.md](docs/QUICKSTART.md)** - Detailed setup guide
+- 🌍 **[docs/MULTI_REGION_SETUP.md](docs/MULTI_REGION_SETUP.md)** - Multi-region setup guide
+- 🏗️ **[docs/MULTI_REGION_ARCHITECTURE.md](docs/MULTI_REGION_ARCHITECTURE.md)** - Architecture details
 - 📦 **[docs/REQUIREMENTS.md](docs/REQUIREMENTS.md)** - Dependencies list
 
 ## Features
@@ -15,13 +27,15 @@ Quick links to get started:
 ### 🛍️ Customer Features
 - **Elegant Design**: Rose-themed aesthetic inspired by luxury boutiques, serif typography
 - **Responsive Design**: Fully optimized for mobile, tablet, and desktop
+- **Global Shopping**: Auto-detect user region (India/US/EU) with native pricing
 - **Product Catalog**: Browse ethnic and western fashion with category navigation
-- **Shopping Cart**: Add to cart with quantity controls and order summary
+- **Shopping Cart**: Region-aware cart with free shipping thresholds
+- **Smart Tax Calculation**: GST (India), Sales Tax (US), VAT (EU) automatically calculated
+- **Distance-Based Shipping**: Calculated from nearest warehouse in your region
 - **Wishlist**: Save favorite items for later
 - **Account Management**: Order history, wishlist, addresses, and settings
-- **Secure Checkout**: Stripe integration with support for cards, Apple Pay, Google Pay
+- **Secure Checkout**: Stripe/Razorpay integration with regional payment methods
 - **Multi-language Support**: 11 languages with automatic locale detection
-- **Multi-currency**: 11 currencies with real-time conversion
 - **AI Chatbot**: 24/7 intelligent customer support
 - **AI Recommendations**: Personalized product suggestions
 

@@ -7,7 +7,7 @@ export default function WomenTopsPage() {
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-4 py-8 md:py-12">
-        <Link href="/shop/women" className="inline-flex items-center gap-2 text-rose-500 hover:text-rose-600 mb-6 md:mb-8 text-sm md:text-base">
+        <Link href="/shop/women" className="inline-flex items-center gap-2 text-earth-teal hover:text-earth-teal mb-6 md:mb-8 text-sm md:text-base">
           <ArrowLeft size={18} className="md:w-5 md:h-5" />
           Back to Women's Collection
         </Link>
@@ -24,7 +24,7 @@ export default function WomenTopsPage() {
               </div>
               <h3 className="text-base text-gray-900 mb-2 font-semibold">Stylish Top {i}</h3>
               <div className="flex items-center gap-2">
-                <p className="text-rose-600 font-bold text-lg">₹{(1200 + i * 200)}</p>
+                <p className="text-earth-teal font-bold text-lg">₹{(1200 + i * 200)}</p>
                 <p className="text-sm text-gray-400 line-through">₹{(1800 + i * 200)}</p>
               </div>
             </Link>

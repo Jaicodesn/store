@@ -2,10 +2,10 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-4 py-12">
-        <h1 className="text-4xl font-serif text-center mb-8">About TrendPad</h1>
+        <h1 className="text-4xl font-serif text-center mb-8">About Vasudhā</h1>
         <div className="max-w-3xl mx-auto space-y-6 text-gray-700">
           <p className="text-lg">
-            Welcome to TrendPad, your premier destination for trending fashion and lifestyle products.
+            Welcome to Vasudhā, your premier destination for trending fashion and lifestyle products.
           </p>
           <p>
             We specialize in both contemporary and traditional ethnic wear, bringing you the finest collection

@@ -37,7 +37,7 @@ export default function MenShopPage() {
                 onClick={() => setActiveCategory(category.name)}
                 className={`px-4 md:px-5 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-colors ${
                   activeCategory === category.name
-                    ? 'bg-rose-500 text-white hover:bg-rose-600'
+                    ? 'bg-earth-water/300 text-white hover:bg-earth-teal'
                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                 }`}
               >
@@ -61,7 +61,7 @@ export default function MenShopPage() {
               </div>
               <h3 className="text-base text-gray-900 mb-2 font-semibold">Stylish Men's Product {i}</h3>
               <div className="flex items-center gap-2">
-                <p className="text-rose-600 font-bold text-lg">₹{(180 + i * 30) * 80}</p>
+                <p className="text-earth-teal font-bold text-lg">₹{(180 + i * 30) * 80}</p>
                 <p className="text-sm text-gray-400 line-through">₹{(180 + i * 30) * 100}</p>
               </div>
             </Link>

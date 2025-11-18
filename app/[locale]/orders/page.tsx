@@ -12,7 +12,7 @@ export default function OrdersPage() {
           <p className="text-gray-600 mb-6">You haven't placed any orders yet</p>
           <Link
             href="/"
-            className="inline-block bg-rose-500 hover:bg-rose-600 text-white px-8 py-3 text-sm uppercase tracking-wider transition-colors"
+            className="inline-block bg-earth-water/300 hover:bg-earth-teal text-white px-8 py-3 text-sm uppercase tracking-wider transition-colors"
           >
             Start Shopping
           </Link>

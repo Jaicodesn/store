@@ -1,6 +1,6 @@
 # 🎉 START HERE - Your E-Commerce Platform is Ready!
 
-## 👋 Welcome to TrendPad!
+## 👋 Welcome to Vasudhā!
 
 An elegant e-commerce platform for trending ethnic and western fashion, featuring a sophisticated rose-themed design inspired by luxury boutiques like Label Anushree.
 
@@ -34,7 +34,7 @@ An elegant e-commerce platform for trending ethnic and western fashion, featurin
 ### 📄 Pages Completed (50+ pages)
 **Main Pages:**
 - `/` - Elegant homepage
-- `/about` - About TrendPad
+- `/about` - About Vasudhā
 - `/careers` - Careers page
 - `/shop` - Shop landing page
 - `/account` - Account dashboard
